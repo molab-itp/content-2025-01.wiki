@@ -31,3 +31,13 @@ func createBlock(rows: Int, columns: Int){
 }
 
 createBlock(rows: 6, columns: 10)
+
+
+
+The difficulties I encountered in the process:
+
+From time to time I didn't notice the need for spaces or typing errors followed by code that couldn't be defined.
+It took me a long time to find out which word I had mistyped.
+And storing it on GitHub is a very complicated thing that I still don't understand. 😭
+
+Time I spent today: 4h
