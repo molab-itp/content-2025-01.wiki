@@ -8,4 +8,4 @@
 - My favorite app is Apple Music because it provides personalized recommendations, seamless integration with my Apple devices, curated playlists, and high-quality audio. It always enhances my listening experience and sets the perfect mood. 
 
 ### If you have a concept for a final project write a short description
-- I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring, or photography.
+- I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
