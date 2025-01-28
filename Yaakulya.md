@@ -1,3 +1,12 @@
+### Week 01 Homework Links
+
+    Name: Yaakulya -- [Week 1 Homework: Swift Basics – Variables, Loops, and Functions.](https://github.com/yaakulya123/molab-2025-01-Yaakulya)
+
+    Rotel - [Yaakulya](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
+
+
+
+
 ### What programming languages have you used? How much?
 - Python: I have experience with **Python** at an intermediate level. I have used it extensively for data analysis, scripting, and building small projects. I’m also familiar with libraries like NumPy and Pandas. 
 - C: I have a beginner to intermediate understanding of **C**, mainly from academic assignments. I’ve used it to learn data structures, algorithms, and low-level programming concepts which helped me build a solid foundation in programming.
