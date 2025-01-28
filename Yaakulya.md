@@ -13,7 +13,7 @@
 
 ---------------
 
-#### Week 1
+### Week 1
 
 Today, I worked on setting up my environment which included creating a GitHub repository, using GitHub Desktop to clone and manage repos and uploading my files to the repository. I also learned how to edit the class wiki in Markdown to share my work, which was a new and useful skill. 
 
