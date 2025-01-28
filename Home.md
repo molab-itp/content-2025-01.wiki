@@ -19,5 +19,10 @@ Welcome to the content-2025-01 wiki!
 
 - Taskin -- [Homework 01] (https://github.com/molab-itp/content-2025-01/wiki/Taskin) week 01
 
+- Prisha -- [Moon Phases] (https://github.com/prishajain-23/molab-2025-prisha/tree/main/Assignment%201%20-%20Generative%20Playground.playground)
+> * Generates random moon phases to make it look like the moon is "broken"
+> * Based off generative playground example
+> * Still confused on functions returning values/parameters
+
 ***
 
