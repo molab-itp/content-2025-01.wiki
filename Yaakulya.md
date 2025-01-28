@@ -1,6 +1,6 @@
 ### What programming languages have you used? How much?
 - Python: I have experience with **Python** at an intermediate level. I have used it extensively for data analysis, scripting, and building small projects. I’m also familiar with libraries like NumPy and Pandas. 
-- C: I have a beginner to intermediate understanding of **C**, mainly from academic assignments. I’ve used it to learn data structures, algorithms, and low-level programming concepts, which helped me build a solid foundation in programming.
+- C: I have a beginner to intermediate understanding of **C**, mainly from academic assignments. I’ve used it to learn data structures, algorithms, and low-level programming concepts which helped me build a solid foundation in programming.
 - JavaScript: With **JavaScript**, I have beginner-level experience. I’ve worked on basic web development tasks, such as manipulating the DOM and creating small interactive features with P5.js.
 
 
