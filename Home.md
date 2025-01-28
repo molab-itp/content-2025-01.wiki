@@ -9,4 +9,8 @@ Welcome to the content-2025-01 wiki!
 **Week 01 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
-- Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift)
+
+- Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift) 
+* * * Emojis changed spacing on console line
+* * * used RandomElement() to pick random Emoji String and Swift prompted me to use: guard var randomString = emojis.randomElement() else { return }
+
