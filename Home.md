@@ -1,6 +1,14 @@
-
-***
 Welcome to the content-2025-01 wiki!
+
+## Week 02 Homework
+
+- work on swift fundamentals
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/02_swift.md#homework-week01)
+
+**Week 02 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
 ## Week 01 Homework
 
@@ -12,25 +20,27 @@ Welcome to the content-2025-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
-- Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift) 
-> * Emojis changed spacing on console line
-> * used RandomElement() to pick random Emoji String and Swift prompted me to use: 
-> * * guard var randomString = emojis.randomElement() else { return }
+- Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift)
 
-- Taskin -- [Homework 01] (https://github.com/molab-itp/content-2025-01/wiki/Taskin) week 01
+  > - Emojis changed spacing on console line
+  > - used RandomElement() to pick random Emoji String and Swift prompted me to use:
+  > - - guard var randomString = emojis.randomElement() else { return }
 
-- Prisha -- [Moon Phases] (https://github.com/prishajain-23/molab-2025-prisha/tree/main/Assignment%201%20-%20Generative%20Playground.playground)
-> * Generates random moon phases to make it look like the moon is "broken"
-> * Based off generative playground example
-> * Still confused on functions returning values/parameters
+- Taskin -- [Homework 01](https://github.com/molab-itp/content-2025-01/wiki/Taskin) week 01
 
-- Yaakulya -- [Homework 01] (https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
-> * Each row adds increasing spaces using String(repeating:), creating a diagonal "wave-like" effect with emojis.
-> * The code cycles through a list of emojis using the modulo operator (%), ensuring the pattern repeats seamlessly even with more rows than emojis.
-> * The function is reusable and flexible—by changing the number of rows or the emoji list. 
+- Prisha -- [Moon Phases](https://github.com/prishajain-23/molab-2025-prisha/tree/main/Assignment%201%20-%20Generative%20Playground.playground)
 
+  > - Generates random moon phases to make it look like the moon is "broken"
+  > - Based off generative playground example
+  > - Still confused on functions returning values/parameters
 
-- Surya [ Homework 01 ](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground) 
-. * prints stars in the shape of a triangle and a square 
+- Yaakulya -- [Homework 01](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
 
-- Rachel [ Homework 01](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift) 
+  > - Each row adds increasing spaces using String(repeating:), creating a diagonal "wave-like" effect with emojis.
+  > - The code cycles through a list of emojis using the modulo operator (%), ensuring the pattern repeats seamlessly even with more rows than emojis.
+  > - The function is reusable and flexible—by changing the number of rows or the emoji list.
+
+- Surya [ Homework 01 ](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground)
+  . \* prints stars in the shape of a triangle and a square
+
+- Rachel [ Homework 01](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift)
