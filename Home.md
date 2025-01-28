@@ -24,5 +24,4 @@ Welcome to the content-2025-01 wiki!
 > * Based off generative playground example
 > * Still confused on functions returning values/parameters
 
-***
-
+- Yaakulya -- [Homework 01] (https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
