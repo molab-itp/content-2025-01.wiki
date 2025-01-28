@@ -1,10 +1,10 @@
-# What programming languages have you used? how much?
+## What programming languages have you used? how much?
 I've used Javascript for ICM in p5.js and C for Arudino IDE. I'm a novice at coding.
 
-# What is your favourite mobile and app and why?
+## What is your favourite mobile and app and why?
 Pinterest! I love pretty pictures
 
-# Final Project Concept
+## Final Project Concept
 Don't have one yet, but I am really interested in haptics!
 
 ***
