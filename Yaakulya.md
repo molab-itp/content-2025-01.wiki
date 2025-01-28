@@ -15,12 +15,12 @@
 
 ### Week 1
 
-Today, I worked on setting up my environment which included creating a GitHub repository, using GitHub Desktop to clone and manage repos and uploading my files to the repository. I also learned how to edit the class wiki in Markdown to share my work, which was a new and useful skill. 
+Today, I worked on setting up my environment which included creating a GitHub repository, using GitHub Desktop to clone and manage repos and uploading my files to the repository. I also learned how to edit the class wiki in Markdown to share my work, which was new and easy to commit any changes if needed.
 
-In Swift, I focused on understanding the basics of variables, loops, and functions by writing a program to create an emoji wave pattern. Each row starts with increasing spaces and cycles through emojis using the modulo operator (%). I used `String(repeating:)` to dynamically align the emojis, and while formatting the output and understanding the logic of cycling emojis were initially tricky, breaking the task into smaller parts helped. Setting up the Xcode Playground and working with GitHub for version control were valuable experiences, though I initially struggled with console visibility which I resolved by activating the console using `Command + Shift + Y`. 
+In Swift, I completed Day 1 tutorial: Variables, constants, strings, and numbers. I particularly focused on understanding the basics of variables, loops, and functions by writing a program to create an emoji wave pattern. Each row starts with increasing spaces and cycles through emojis using the modulo operator (%). I used `String(repeating:)` to dynamically align the emojis, and while formatting the output and understanding the logic of cycling emojis were initially tricky, breaking the task into smaller parts helped. Setting up the Xcode Playground and working with GitHub for version control were valuable experiences, though I initially struggled with result visibility which I resolved by activating the console using `Command + Shift + Y`. 
 
 - [Yaakulya's Week 1 Playground](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
 
 Overall, it was a good start to practicing programming basics and getting familiar with the workflow.
-Time spent: 3 Hours 
+Time spent: 4 Hours 
 
