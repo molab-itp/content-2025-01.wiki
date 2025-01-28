@@ -2,9 +2,16 @@
 - Name: Yaakulya [Week 1 Homework: Swift Basics – Variables, Loops, and Functions](https://github.com/yaakulya123/molab-2025-01-Yaakulya)
 - [Week 1 Playground Code](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
 
+Today, I worked on setting up my environment which included creating a GitHub repository, using GitHub Desktop to clone and manage repos and uploading my files to the repository. I also learned how to edit the class wiki in Markdown to share my work, which was new and easy to commit any changes if needed.
 
+In Swift, I completed Day 1 tutorial: Variables, constants, strings, and numbers. I particularly focused on understanding the basics of variables, loops, and functions by writing a program to create an emoji wave pattern. Each row starts with increasing spaces and cycles through emojis using the modulo operator (%). I used `String(repeating:)` to dynamically align the emojis, and while formatting the output and understanding the logic of cycling emojis were initially tricky, breaking the task into smaller parts helped. Setting up the Xcode Playground and working with GitHub for version control were valuable experiences, though I initially struggled with result visibility which I resolved by activating the console using `Command + Shift + Y`. 
 
+- [Yaakulya's Week 1 Playground](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
 
+Overall, it was a good start to practicing programming basics and getting familiar with the workflow.
+Time spent: 4 Hours 
+
+------
 
 ### What programming languages have you used? How much?
 - Python: I have experience with **Python** at an intermediate level. I have used it extensively for data analysis, scripting, and building small projects. I’m also familiar with libraries like NumPy and Pandas. 
@@ -18,17 +25,4 @@
 ### If you have a concept for a final project write a short description
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
-
----------------
-
-### Week 1
-
-Today, I worked on setting up my environment which included creating a GitHub repository, using GitHub Desktop to clone and manage repos and uploading my files to the repository. I also learned how to edit the class wiki in Markdown to share my work, which was new and easy to commit any changes if needed.
-
-In Swift, I completed Day 1 tutorial: Variables, constants, strings, and numbers. I particularly focused on understanding the basics of variables, loops, and functions by writing a program to create an emoji wave pattern. Each row starts with increasing spaces and cycles through emojis using the modulo operator (%). I used `String(repeating:)` to dynamically align the emojis, and while formatting the output and understanding the logic of cycling emojis were initially tricky, breaking the task into smaller parts helped. Setting up the Xcode Playground and working with GitHub for version control were valuable experiences, though I initially struggled with result visibility which I resolved by activating the console using `Command + Shift + Y`. 
-
-- [Yaakulya's Week 1 Playground](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
-
-Overall, it was a good start to practicing programming basics and getting familiar with the workflow.
-Time spent: 4 Hours 
 
