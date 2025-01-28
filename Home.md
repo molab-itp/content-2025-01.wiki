@@ -25,6 +25,6 @@ Welcome to the content-2025-01 wiki!
 > * Still confused on functions returning values/parameters
 
 - Yaakulya -- [Homework 01] (https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
-> Each row adds increasing spaces using String(repeating:), creating a diagonal "wave-like" effect with emojis.
-> The code cycles through a list of emojis using the modulo operator (%), ensuring the pattern repeats seamlessly even with more rows than emojis.
-> The function is reusable and flexible—by changing the number of rows or the emoji list. 
+> * Each row adds increasing spaces using String(repeating:), creating a diagonal "wave-like" effect with emojis.
+> * The code cycles through a list of emojis using the modulo operator (%), ensuring the pattern repeats seamlessly even with more rows than emojis.
+> * The function is reusable and flexible—by changing the number of rows or the emoji list. 
