@@ -28,3 +28,7 @@ Welcome to the content-2025-01 wiki!
 > * Each row adds increasing spaces using String(repeating:), creating a diagonal "wave-like" effect with emojis.
 > * The code cycles through a list of emojis using the modulo operator (%), ensuring the pattern repeats seamlessly even with more rows than emojis.
 > * The function is reusable and flexible—by changing the number of rows or the emoji list. 
+
+
+- Surya [ Homework 01 ] ( https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground) 
+. * prints stars in the shape of a triangle and a square 
