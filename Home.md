@@ -30,7 +30,7 @@ Welcome to the content-2025-01 wiki!
 > * The function is reusable and flexible—by changing the number of rows or the emoji list. 
 
 
-- Surya [ Homework 01 ] ( https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground) 
+- Surya [ Homework 01 ](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground) 
 . * prints stars in the shape of a triangle and a square 
 
-- Rachel [ Homework 01 ] ( https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift) 
+- Rachel [ Homework 01](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift) 
