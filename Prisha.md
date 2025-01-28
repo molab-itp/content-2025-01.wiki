@@ -1,13 +1,15 @@
-## What programming languages have you used? how much?
+### What programming languages have you used? how much?
 I've used Javascript for ICM in p5.js and C for Arudino IDE. I'm a novice at coding.
 
-## What is your favourite mobile and app and why?
+### What is your favourite mobile and app and why?
 Pinterest! I love pretty pictures
 
-## Final Project Concept
+### Final Project Concept
 Don't have one yet, but I am really interested in haptics!
 
 ***
+## 100 Days of Swift UI
+
 ### Days 1-5 (100 Days of Swift UI)
 This stuff was pretty easy to understand, just some basic syntax changes to note. Also got introduced to sets, enums, and dictionaries which were all new for me. I understand these things conceptually, but definitely need to practice actually applying them more. If/else conditions are very familiar, nothing crazy there. Ternary operator is new for me but made sense and I can apply it.
 
