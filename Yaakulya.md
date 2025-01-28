@@ -15,5 +15,5 @@
 
 Today, I learned the basics of Swift programming, focusing on variables, loops and functions. I wrote a program to create a basic emoji wave pattern, where each row starts with increasing spaces and cycles through a list of emojis using the modulo operator (%). The logic involved dynamically aligning the emojis using `String(repeating:)` for spaces and iterating over the emojis to create a wave effect. While formatting the output and understanding modulo operations were initially tricky, breaking the task into smaller parts helped me understand the process better. Setting up the Xcode Playground and working with GitHub for version control were also valuable experiences, though I initially struggled with console visibility, which I resolved by activating the console using `Command + Shift + Y`.
 
-- [Yaakulya's Week 1 Playground](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift)
+- [Yaakulya's Week 1 Playground](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
 
