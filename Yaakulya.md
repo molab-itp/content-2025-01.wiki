@@ -9,3 +9,11 @@
 
 ### If you have a concept for a final project write a short description
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
+
+
+---------------
+
+Today, I learned the basics of Swift programming, focusing on variables, loops and functions. I wrote a program to create a basic emoji wave pattern, where each row starts with increasing spaces and cycles through a list of emojis using the modulo operator (%). The logic involved dynamically aligning the emojis using `String(repeating:)` for spaces and iterating over the emojis to create a wave effect. While formatting the output and understanding modulo operations were initially tricky, breaking the task into smaller parts helped me understand the process better. Setting up the Xcode Playground and working with GitHub for version control were also valuable experiences, though I initially struggled with console visibility, which I resolved by activating the console using `Command + Shift + Y`.
+
+- [Yaakulya's Week 1 Playground](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift)
+
