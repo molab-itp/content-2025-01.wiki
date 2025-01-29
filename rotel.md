@@ -14,29 +14,49 @@ TBD!
 
 
 ***
-### 1/21/2025 – did first 2 days of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+## 1/21/2025 – did first 2 days of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 Nothing too groundbreaking here. Introduces variables (declared with var), constants (declared with let), printing, integers, strings, multi-line strings, string interpolation, booleans. Videos go over basic core concepts in most programming languages. It is really nice that Swift is a newer language that emphasizes convenience, particularly with string interpolation and certain built-in functions (toggle for booleans, multiple string functions). Covers a lot in a short amount of time.
 
 ***
-### 1/23/2025 – did days 3 and 4 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+## 1/23/2025 – did days 3 and 4 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 Lots of good stuff with arrays, dictionaries, sets, and enums. I had encountered arrays, dictionaries, and sets before (took a lot longer to get to these data types in previous classes). Swift makes them very easy to use but also a bit confusing when declaring since they all use the same symbols of brackets and parentheses. But these are very powerful and Swift makes them easier than other strictly-typed languages.
 
 Enums I had not encountered. I’ve heard of cases so was familiar with that concept.
 
 ***
 
-### 1/24/2025 – did day 5 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+## 1/24/2025 – did day 5 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
 This section had a slight uptick in difficulty but nothing I have not seen before. I had to refresh myself on how the ternary operator worked. I also had to learn how Swift uses the “>” and “<” to compare strings (based on cumulative Unicode values, it turns out).
 
 ***
 
-### 1/26/2025 – did day 6 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+## 1/26/2025 – did day 6 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
 Loops! Very essential. Again, not much new for me here except for learning the range syntax for loops (1…100, 1..<100, 1…). This was very helpful and good to know. Also, it’s good to know you can name loops to keep track and break a loop properly when dealing with nested loops.
 
 ***
 
-### 1/27/2025 – did day 7 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+## 1/27/2025 – did day 7 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
 Finished out the week with good ol' functions. Took awhile to get used to naming parameters, calling parameters with names, and returning a single-line expression without the word 'return'
+
+***
+
+## 1/29/2025 – did day 8 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Covered throws, throw, try, catch, do. All are familiar concepts, though Swift presents new twists. The newness came from defining errors with enums and the format of the do-try-catch blocks. But it all made sense, and I find it more helpful than other languages with do-try-catch. I had **one question from this section: How can I present the actual error alongside the printed message I define?** Example below:
+
+do {
+    let result = try checkPassword(stringA)
+    print("Password rating: \(result)")
+} catch PasswordError.short{
+    print("Please use a longer password.") **//how to include actual error alongside on console??**
+} catch PasswordError.obvious{
+    print("You deadass bro?")
+} catch{
+    print("Error!")
+}
+
+***
+
