@@ -45,9 +45,11 @@ Finished out the week with good ol' functions. Took awhile to get used to naming
 
 ## 1/29/2025 – did day 8 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
-Covered throws, throw, try, catch, do. All are familiar concepts, though Swift presents new twists. The newness came from defining errors with enums and the format of the do-try-catch blocks. But it all made sense, and I find it more helpful than other languages with do-try-catch. I had **one question from this section: How can I present the actual error alongside the printed message I define?** Example below:
+Covered throws, throw, try, catch, do. All are familiar concepts, though Swift presents new twists. The newness came from defining errors with enums and the format of the do-try-catch blocks. But it all made sense, and I find it more helpful than other languages with do-try-catch. I had **one question from this section: How can I present the actual error alongside the printed message I define?** 
 
-do {
+Example below:
+
+`do {
     let result = try checkPassword(stringA)
     print("Password rating: \(result)")
 } catch PasswordError.short{
@@ -57,6 +59,6 @@ do {
 } catch{
     print("Error!")
 }
-
+`
 ***
 
