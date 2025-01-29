@@ -49,16 +49,16 @@ Covered throws, throw, try, catch, do. All are familiar concepts, though Swift p
 
 Example below:
 
-`do {
-    let result = try checkPassword(stringA)
-    print("Password rating: \(result)")
-} catch PasswordError.short{
-    print("Please use a longer password.") **//how to include actual error alongside on console??**
-} catch PasswordError.obvious{
-    print("You deadass bro?")
-} catch{
-    print("Error!")
-}
-`
+> `do {
+>     let result = try checkPassword(stringA)
+>     print("Password rating: \(result)")
+> } catch PasswordError.short{
+>     print("Please use a longer password.") **//how to include actual error alongside on console??**
+> } catch PasswordError.obvious{
+>     print("You deadass bro?")
+> } catch{
+>     print("Error!")
+> }
+> `
 ***
 
