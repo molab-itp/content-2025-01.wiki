@@ -5,7 +5,7 @@ I've used Javascript for ICM in p5.js and C for Arudino IDE. I'm a novice at cod
 Pinterest! I love pretty pictures
 
 ## Final Project Concept
-Don't have one yet, but I am really interested in haptics!
+A DJ controller app? Like something that uses an internal audio cable (can I even code this lol) where you can mix tracks together in super basic ways. Ideally works offline. Mostly I just get bored on the subway and I want something to do that's not Candy Crush.
 
 ***
 ## 100 Days of Swift UI
