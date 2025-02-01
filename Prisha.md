@@ -15,3 +15,6 @@ This stuff was pretty easy to understand, just some basic syntax changes to note
 
 ### Days 6-7
 These two days were definitely harder. Day 6 was all kinds of loops, which I understood for the most part/am familiar with. A little confused on break and continue and when to actually apply them as opposed to just coding in an exit condition in the conditional itself. Day 7 was functions and returning values, and I was _really_ confused here. Definitely want to review these concepts more and practice putting them into use.
+
+### Day 8
+Worked through this one slowly. Error handling took up most of the time and definitely need to practice it more but we're getting there. Worked through Checkpoint 4 REALLY slowly but made it through that too. Curious to take error handling to a bigger scale with arrays and more items.
