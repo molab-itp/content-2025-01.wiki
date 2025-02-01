@@ -77,3 +77,8 @@ catch{
  `
 ***
 
+## 1/31/2025 – did day 9 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned a lot on this day. Closures are Swift's version of callback functions. Having that reference point, I was able to understand the concept, though the parameters having names confused me some. Eventually, I got the hang of syntax and saw how convenient closures can eventually be. In particular, the shorthand syntax is helpful for the built-in functions such as sorted, filter, etc. The code all took me a while to debug and process mentally, but everything made sense. 
+
+***
