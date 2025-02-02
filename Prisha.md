@@ -18,3 +18,6 @@ These two days were definitely harder. Day 6 was all kinds of loops, which I und
 
 ### Day 8
 Worked through this one slowly. Error handling took up most of the time and definitely need to practice it more but we're getting there. Worked through Checkpoint 4 REALLY slowly but made it through that too. Curious to take error handling to a bigger scale with arrays and more items.
+
+### Day 9
+It took me two days to do Day 9. Closures are really hard. Definitely need to review this concept a lot more. Checkpoint 5 also took me a long time to get done.
