@@ -13,7 +13,10 @@ Welcome to the content-2025-01 wiki!
 - Rotel - [Rendering Last Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/Week02/Week02_HW.playground/Contents.swift)
   > - Took a lot of time figuring out how to rotate an image - found a solution ( https://stackoverflow.com/questions/27092354/rotating-uiimage-in-swift)
   > - also took a long time figuring out how to reference foregroundColor properly as an attribute of NSAttributedString but figured it out
- 
+
+- Prisha - [ASCII Moon Phases](https://github.com/prishajain-23/molab-2025-prisha/tree/main/asciiMoonPhases.playground)
+  > - Modified weaving code from animal playground and applied it to separate images of ASCII moon from [ASCII Art](https://www.asciiart.eu/space/moons)
+  > - Still want to review string properties + how to call files/libraries from outside the playground
 
 ## Week 01 Homework
 
