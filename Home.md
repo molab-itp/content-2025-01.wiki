@@ -11,6 +11,9 @@ Welcome to the content-2025-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
 - Rotel - [Rendering Last Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/Week02/Week02_HW.playground/Contents.swift)
+  > - Took a lot of time figuring out how to rotate an image - found a solution ( https://stackoverflow.com/questions/27092354/rotating-uiimage-in-swift)
+  > - also took a long time figuring out how to reference foregroundColor properly as an attribute of NSAttributedString but figured it out
+ 
 
 ## Week 01 Homework
 
