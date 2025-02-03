@@ -82,3 +82,9 @@ catch{
 Learned a lot on this day. Closures are Swift's version of callback functions. Having that reference point, I was able to understand the concept, though the parameters having names confused me some. Eventually, I got the hang of syntax and saw how convenient closures can eventually be. In particular, the shorthand syntax is helpful for the built-in functions such as sorted, filter, etc. The code all took me a while to debug and process mentally, but everything made sense. 
 
 ***
+
+## 2/2/2025 – did day 10 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned a lot on this day about structs. Structs remind me a lot of classes and objects from Java and other languages. Swift has made properties, methods, getting/setting, initializing more intuitive than past languages (believe it or not). Property Observers were a new thing for me, and they are very handy in processing monotonous and repetitive simple actions in code (which will be a lot in any program). However, I am confused about **the WillSet property observer** and would like a more comprehensive demonstration on that. 
+
+***
