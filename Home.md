@@ -10,6 +10,8 @@ Welcome to the content-2025-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
+- Rotel - [Rendering Last Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/Week02/Week02_HW.playground/Contents.swift)
+
 ## Week 01 Homework
 
 - work on swift fundamentals
