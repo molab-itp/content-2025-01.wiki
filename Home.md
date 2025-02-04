@@ -18,6 +18,11 @@ Welcome to the content-2025-01 wiki!
   > - Modified weaving code from animal playground and applied it to separate images of ASCII moon from [ASCII Art](https://www.asciiart.eu/space/moons)
   > - Still want to review string properties + how to call files/libraries from outside the playground
 
+- Yaakulya - [Animals + BatMan Logo] https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week2/MyPlayground.playground/Contents.swift
+  > - Initially ASCII files were not loading as expected, but I fixed by ensuring that all `.txt` files were placed inside the `Resources` folder in the Playground package.
+  > - There was an Syntax error in `print("Failed to load ASCII image: \(filename)\" )` , took a lot of time to figure out the logic but realized that syntax is incorrect so I fixed incorrect escape sequence by removing unnecessary backslashes.
+  > - Helpful Resource:[ASCII Art Batman Collection](https://www.asciiart.eu/comics/batman) – This page was very useful for ASCII archives, I've taken batman ASCII image from here!
+
 ## Week 01 Homework
 
 - work on swift fundamentals
