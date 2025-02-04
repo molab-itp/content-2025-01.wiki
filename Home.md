@@ -23,6 +23,13 @@ Welcome to the content-2025-01 wiki!
   > - There was an Syntax error in `print("Failed to load ASCII image: \(filename)\" )` , took a lot of time to figure out the logic but realized that syntax is incorrect so I fixed incorrect escape sequence by removing unnecessary backslashes.
   > - Helpful Resource:[ASCII Art Batman Collection](https://www.asciiart.eu/comics/batman) – This page was very useful for ASCII archives, I've taken batman ASCII image from here!
 
+
+- Taskin - [Cat ASCII] https://github.com/TaskinRe/Molab-2025/blob/main/Week2/week2_assign.playground/Contents.swift
+  > - Issue with deprecated method: I got a warning because `String(contentsOf:)` was deprecated in iOS 18. To fix it, I updated the code to use `String(contentsOf:encoding:)`, which is the recommended way to load text files now.
+  
+  > - Error when loading the file: At first, I wasn't handling errors properly when trying to read the file. To fix this, I wrapped the file loading in a `do-catch` block so that any errors would be caught and printed making it easier to debug.
+
+
 ## Week 01 Homework
 
 - work on swift fundamentals
