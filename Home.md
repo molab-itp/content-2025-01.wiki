@@ -46,8 +46,6 @@ Welcome to the content-2025-01 wiki!
   > - used RandomElement() to pick random Emoji String and Swift prompted me to use:
   > - - guard var randomString = emojis.randomElement() else { return }
 
-- Taskin -- [Homework 01](https://github.com/molab-itp/content-2025-01/wiki/Taskin) week 01
-
 - Prisha -- [Moon Phases](https://github.com/prishajain-23/molab-2025-prisha/tree/main/Assignment%201%20-%20Generative%20Playground.playground)
 
   > - Generates random moon phases to make it look like the moon is "broken"
@@ -62,5 +60,10 @@ Welcome to the content-2025-01 wiki!
 
 - Surya [ Homework 01 ](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_01.playground)
   . \* prints stars in the shape of a triangle and a square
+
+- Taskin -- [Homework 01](https://github.com/TaskinRe/Molab-2025/blob/main/Week_01/MyPlayground.playground/Contents.swift) week 01
+  > - Flower Art Creation: Used a function `createFlowerArt(petalSize:)` to generate a flower pattern using emojis like 🌸 for petals and 🌿 for the stem. The function uses loops to build the flower's top, stem, and bottom.
+
+  > -  Customization: By changing the `petalSize` variable, the size of the flower can be adjusted, and the flower pattern can be further customized by switching the emojis for different designs.
 
 - Rachel [ Homework 01](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift)
