@@ -10,25 +10,32 @@ Welcome to the content-2025-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+
 - Rotel - [Rendering Last Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/Week02/Week02_HW.playground/Contents.swift)
+
   > - Took a lot of time figuring out how to rotate an image - found a solution ( https://stackoverflow.com/questions/27092354/rotating-uiimage-in-swift)
   > - also took a long time figuring out how to reference foregroundColor properly as an attribute of NSAttributedString but figured it out
 
 - Prisha - [ASCII Moon Phases](https://github.com/prishajain-23/molab-2025-prisha/tree/main/asciiMoonPhases.playground)
+
   > - Modified weaving code from animal playground and applied it to separate images of ASCII moon from [ASCII Art](https://www.asciiart.eu/space/moons)
   > - Still want to review string properties + how to call files/libraries from outside the playground
 
 - Yaakulya - [Animals + BatMan Logo] https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week2/MyPlayground.playground/Contents.swift
+
   > - Initially ASCII files were not loading as expected, but I fixed by ensuring that all `.txt` files were placed inside the `Resources` folder in the Playground package.
   > - There was an Syntax error in `print("Failed to load ASCII image: \(filename)\" )` , took a lot of time to figure out the logic but realized that syntax is incorrect so I fixed incorrect escape sequence by removing unnecessary backslashes.
   > - Helpful Resource:[ASCII Art Batman Collection](https://www.asciiart.eu/comics/batman) – This page was very useful for ASCII archives, I've taken batman ASCII image from here!
 
-
 - Taskin - [Cat ASCII] https://github.com/TaskinRe/Molab-2025/blob/main/Week2/week2_assign.playground/Contents.swift
-  > - Issue with deprecated method: I got a warning because `String(contentsOf:)` was deprecated in iOS 18. To fix it, I updated the code to use `String(contentsOf:encoding:)`, which is the recommended way to load text files now.
-  
-  > - Error when loading the file: At first, I wasn't handling errors properly when trying to read the file. To fix this, I wrapped the file loading in a `do-catch` block so that any errors would be caught and printed making it easier to debug.
 
+  > - Issue with deprecated method: I got a warning because `String(contentsOf:)` was deprecated in iOS 18. To fix it, I updated the code to use `String(contentsOf:encoding:)`, which is the recommended way to load text files now.
+
+  > - Error when loading the file: At first, I wasn't handling errors properly when trying to read the file. To fix this, I wrapped the file loading in a `do-catch` block so that any errors would be caught and printed making it easier to debug.
 
 ## Week 01 Homework
 
@@ -39,6 +46,10 @@ Welcome to the content-2025-01 wiki!
 **Week 01 Homework Links**
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
 - Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift)
 
@@ -62,8 +73,9 @@ Welcome to the content-2025-01 wiki!
   . \* prints stars in the shape of a triangle and a square
 
 - Taskin -- [Homework 01](https://github.com/TaskinRe/Molab-2025/blob/main/Week_01/MyPlayground.playground/Contents.swift) week 01
+
   > - Flower Art Creation: Used a function `createFlowerArt(petalSize:)` to generate a flower pattern using emojis like 🌸 for petals and 🌿 for the stem. The function uses loops to build the flower's top, stem, and bottom.
 
-  > -  Customization: By changing the `petalSize` variable, the size of the flower can be adjusted, and the flower pattern can be further customized by switching the emojis for different designs.
+  > - Customization: By changing the `petalSize` variable, the size of the flower can be adjusted, and the flower pattern can be further customized by switching the emojis for different designs.
 
 - Rachel [ Homework 01](https://github.com/Pigrrui/molab-2025-01-RZ/blob/main/Week%201/Week1.playground/Contents.swift)
