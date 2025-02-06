@@ -12,7 +12,7 @@ Welcome to the content-2025-01 wiki!
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 04 Surya -- Ascii Shape Generator - ([Link to your homework repo molab-2025-01-nickname/week03](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_02.playground))
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 
 - Rotel - [Rendering Last Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/Week02/Week02_HW.playground/Contents.swift)
