@@ -88,3 +88,9 @@ Learned a lot on this day. Closures are Swift's version of callback functions. H
 Learned a lot on this day about structs. Structs remind me a lot of classes and objects from Java and other languages. Swift has made properties, methods, getting/setting, initializing more intuitive than past languages (believe it or not). Property Observers were a new thing for me, and they are very handy in processing monotonous and repetitive simple actions in code (which will be a lot in any program). However, I am confused about **the WillSet property observer** and would like a more comprehensive demonstration on that. 
 
 ***
+
+## 2/6/2025 – did day 11 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned about access control and static. A good review as this is handled much differently than in Java, and I had forgotten how these concepts worked. Access control is essential when running a program handing actual data, making sure sensitive informations stays private. The static property is helpful for accessing values and methods across an application without having to navigate instantiation of different structs. 
+
+***
