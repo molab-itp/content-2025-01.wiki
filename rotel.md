@@ -94,3 +94,19 @@ Learned a lot on this day about structs. Structs remind me a lot of classes and 
 Learned about access control and static. A good review as this is handled much differently than in Java, and I had forgotten how these concepts worked. Access control is essential when running a program handing actual data, making sure sensitive informations stays private. The static property is helpful for accessing values and methods across an application without having to navigate instantiation of different structs. 
 
 ***
+
+## 2/7/2025 – did day 12 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned about classes and how they're different from structs in Swift. Classes have key differences:
+
+* Classes do not come with synthesized memberwise initializers.
+* One class can be built upon (“inherit from”) another class, gaining its properties and methods.
+* Copies of structs are always unique, whereas copies of classes actually point to the same shared data.
+* Classes have deinitializers, which are methods that are called when an instance of the class is destroyed, but structs do not.
+* Variable properties in constant classes can be modified freely, but variable properties in constant structs cannot.
+
+I was familiar with inheritance, initialization, and overriding. Deinitializing was a new concept but a very straightforward one that's helpful for tracking. The idea of a class being a reference type was also new to me, but I understood quickly how copying between classes changed the underlying pot of data they shared. A lot of learning Swift is learning what's good for memory (classes refer to spots in memory, can change) vs. what is not ideal (structs needing to be unique and each take up a chunk of memory). 
+
+
+
+***
