@@ -4,11 +4,11 @@ Welcome to the content-2025-01 wiki!
 
 - work on swift fundamentals
 - create a single view SwiftUI app that produces image that is composed of some random elements similar to 10print in
-  [03-Canvas-Explore](https://github.com/molab-itp/content-2025-01/blob/main/weeks/03_swiftui.md#homework-week03)
+  [03-Canvas-Explore](https://github.com/molab-itp/03-Canvas-Explore)
   make use of arrays and random numbers
   ok to run in simulator
 - enter required links below
-- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/03_swift.md#homework-week03)
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/03_swiftui.md#homework-week03)
 
 **Week 03 Homework Links**
 
