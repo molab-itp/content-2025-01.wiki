@@ -1,5 +1,24 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 03 Homework
+
+- work on swift fundamentals
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/03_swift.md#homework-week03)
+
+**Week 03 Homework Links**
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- Rotel - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- Prisha - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- Yaakulya - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- Taskin - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+
 ## Week 02 Homework
 
 - work on swift fundamentals
