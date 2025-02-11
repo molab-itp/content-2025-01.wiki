@@ -4,7 +4,7 @@
 
 ## week 2 
 
-### week 3 Swift UI
+## week 3 Swift UI
 Learning:
 10 PRINT：choose from / and \.
 
