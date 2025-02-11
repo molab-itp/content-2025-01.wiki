@@ -31,4 +31,45 @@ Time spent: 4 Hours
 ### If you have a concept for a final project write a short description
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
+----
+### Day 4: Understanding Views and Modifiers  
+
+Today, I focused on deepening my understanding of **views** and **modifiers** in SwiftUI, as outlined in the [Day 4 material](https://www.hackingwithswift.com/100/swiftui/4). Views are the building blocks of SwiftUI, and everything you see on the screen—text, buttons, images—is a view. I learned that views can be combined and nested to create complex layouts. For example, a `Text` view inside a `Button` view creates a clickable text element.  
+
+Modifiers are used to customize views. They are methods that you chain onto views to change their appearance or behavior. For instance, adding `.font(.title)` to a `Text` view changes its font size to the title style, and `.foregroundColor(.blue)` changes the text color to blue. I also explored how modifiers like `.padding()` and `.background()` can be used to add spacing and background colors to views. For example:  
+
+`Text("Hello, SwiftUI!")
+    .font(.largeTitle)
+    .foregroundColor(.white)
+    .padding()
+    .background(Color.blue)
+    .cornerRadius(10) `
+
+### Day 3: Working with Images and Modifiers  
+
+Today, I explored how to work with images in SwiftUI and learned about the power of modifiers to customize views. I started by adding an image to the UI using the `Image` view. For example, `Image("example-image")` loads an image named "example-image" from the asset catalog. I also learned about system icons using `Image(systemName:)`, which allows you to use SF Symbols—Apple’s built-in icon library. For instance, `Image(systemName: "star.fill")` displays a filled star icon.  
+
+Modifiers were a major focus today. These are methods that you chain onto views to change their appearance or behavior. For example, adding `.resizable()` to an `Image` view makes it scale to fit its container, and `.frame(width: 100, height: 100)` sets its size. I also experimented with modifiers like `.cornerRadius(10)` to round the corners of an image and `.shadow(radius: 5)` to add a drop shadow. Another useful modifier was `.clipShape()`, which allows you to clip an image into shapes like circles or rectangles. For example, `.clipShape(Circle())` turns an image into a circular avatar.  
+
+I also learned about the `overlay()` and `background()` modifiers, which let you layer additional views on top of or behind a view. For instance, adding a `Text` overlay to an image creates a caption effect. By the end, I felt comfortable using images and modifiers to create visually appealing and dynamic UIs. These tools are incredibly versatile, and I’m excited to see how they can be combined with other SwiftUI features to build even more complex designs.  
+
+
+
+
+
+### Day 2: Building Layouts with Stacks  
+
+Today, I delved deeper into SwiftUI’s layout system, focusing on stacks—`VStack`, `HStack`, and `ZStack`. These are essential for arranging views in vertical, horizontal, and layered layouts, respectively. I started with `VStack`, which arranges views vertically. For example, placing two `Text` views inside a `VStack` stacks them one above the other. Similarly, `HStack` arranges views horizontally, which is perfect for creating rows of elements like buttons or images. I also experimented with `ZStack`, which layers views on top of each other, useful for creating overlays or complex designs.  
+
+One of the key concepts I learned was the `Spacer` view, which pushes content apart within a stack. For instance, using `Spacer()` in a `VStack` pushes views to the top and bottom, creating flexible layouts. I also explored alignment and spacing properties in stacks, such as `alignment: .leading` or `spacing: 20`, which give fine-grained control over how views are positioned. Additionally, I discovered the `padding()` modifier, which adds space around views to improve readability and aesthetics. For example, adding `.padding()` to a `Text` view ensures it doesn’t touch the edges of the screen.  
+
+By the end of Day 2, I felt confident building basic layouts using stacks and modifiers. The combination of `VStack`, `HStack`, and `ZStack` provides a powerful toolkit for structuring UIs, and I’m excited to see how these concepts scale as I build more complex interfaces in the coming days.  
+
+### Day 1: Introduction to SwiftUI  
+
+Today, I started my journey into SwiftUI, Apple's declarative framework for building user interfaces. The biggest takeaway was understanding how SwiftUI simplifies UI development compared to UIKit by using a declarative syntax. Instead of writing lengthy, imperative code to describe how the UI should behave, SwiftUI allows you to declare what you want the UI to do. For example, creating a button is as simple as writing `Button("Click Me") { print("Button clicked!") }`. This approach feels more intuitive and less error-prone. I also explored Xcode's live preview feature, which is a game-changer—it lets you see your UI updates in real-time as you code, making the development process faster and more interactive.  
+
+I learned about some fundamental SwiftUI components, such as `Text`, `Button`, and `VStack` (a vertical stack for arranging views). For instance, combining a `Text` view and a `Button` inside a `VStack` creates a simple, vertically stacked layout. Additionally, I got introduced to state management using the `@State` property wrapper, which allows you to manage local state changes effortlessly. For example, a `Toggle` component can be bound to a `@State` variable like `@State private var isOn = false`, and SwiftUI automatically updates the UI when the state changes. Overall, Day 1 gave me a solid foundation in SwiftUI's core concepts, and I’m excited to explore more advanced topics in the coming days.  
+
+
 
