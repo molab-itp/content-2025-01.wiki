@@ -19,7 +19,7 @@ Welcome to the content-2025-01 wiki!
 - 04 Surya -- [Goal!](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_03)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - Rotel - [To the Beatmakers](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/hw3)
-- Prisha - [Bezier Flower](https://github.com/prishajain-23/molab-2025-prisha/tree/main/Week%203)
+- Prisha - [Bezier Flower](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week3Assignment)
 - Yaakulya - [Slash Design](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
 - Taskin - [Random Design](https://github.com/TaskinRe/Molab-2025/blob/main/Week3/week03.playground/Contents.swift)
   > - At first, I had problem with seeing the image, Initially I had forgotten to write import playground and that caused me error in     generating the image. Later, the image was coming in a very small dimension, could be because of the frame size. After checking on the [Resource](https://www.hackingwithswift.com/quick-start/swiftui/how-to-provide-relative-sizes-using-geometryreader), I found a function called Geometry Reader that can be used as an alternative without giving an exact frame size. This solved my problem of the small image. I also added a `.onAppear` for debugging. 
