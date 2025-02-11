@@ -20,7 +20,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - Rotel - [To the Beatmakers](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/hw3)
 - Prisha - [Bezier Flower](https://github.com/prishajain-23/molab-2025-prisha/tree/main/Week%203)
-- Yaakulya - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- Yaakulya - [Slash Design](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
 - Taskin - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
 
 ## Week 02 Homework
