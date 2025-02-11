@@ -32,6 +32,11 @@ Time spent: 4 Hours
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
 ----
+### Day 6: Working with Forms and Navigation  
+
+Today, I explored **forms** and **navigation** in SwiftUI. Forms are a powerful way to group input controls like text fields, toggles, and sliders into a single, cohesive interface. I created a settings form using the `Form` view, which included a `TextField` for user input, a `Toggle` for enabling notifications, and a `Picker` for selecting themes. This automatically styled the controls in a clean, list-like structure. I also learned about **navigation**, which allows users to move between screens in an app. Using `NavigationView` and `NavigationLink`, I built a list of items where each item linked to a detail view. For example, tapping "Item 1" navigated to a detail view displaying "Detail for Item 1". I customized the navigation bar with modifiers like `.navigationTitle()` and `.navigationBarItems()` to improve the user experience. By the end of Day 6, I had a solid understanding of how to build interactive forms and implement navigation in SwiftUI, which are essential for creating user-friendly apps.  
+
+
 ### Day 5: Conditional Views and View Composition  
 
 Today, I explored **conditional views** and **view composition** in SwiftUI. Conditional views allow you to show or hide views based on certain conditions, making your UI dynamic and responsive. For example, using an `if` statement inside a `ViewBuilder` (like a `VStack` or `Button`) lets you conditionally include or exclude views. In one example, I created a `VStack` that displays a welcome message if the user is logged in (`isLoggedIn` is `true`) or a login button if they aren’t. This approach is incredibly useful for creating adaptive interfaces that respond to changes in state or user input.  
