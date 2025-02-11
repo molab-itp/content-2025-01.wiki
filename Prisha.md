@@ -21,3 +21,14 @@ Worked through this one slowly. Error handling took up most of the time and defi
 
 ### Day 9
 It took me two days to do Day 9. Closures are really hard. Definitely need to review this concept a lot more. Checkpoint 5 also took me a long time to get done.
+
+### Day 10
+
+***
+## [Developer Tutorials](https://developer.apple.com/tutorials/swiftui)
+
+### Understanding layout
+This was hugely helpful in understanding how to work with a SwiftUI file. Starting to feel more like p5 again :)
+
+### Drawing and animation
+Worked through drawing with Bezier curves, and learned gradients. Definitely want more practice with them! A little confused on addCurve(to: ) vs addQuadCurve(to: ) methods
