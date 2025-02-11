@@ -1,3 +1,11 @@
+### Week 03 Homework Links 
+
+Project Link: [Click Here](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
+
+- I spent most of my time learning how the Canvas view works and how to draw random diagonal lines using Path. At first, I tried using Rectangle() instead of Path, but it didn’t work because Rectangle() doesn’t allow drawing diagonal lines. I fixed this by using Path.move(to:) and Path.addLine(to:) to create slashes.
+
+- Initially, the pattern kept clearing and restarting, which wasn’t what I wanted. I struggled to find a way to stop drawing once the grid was full. After testing different conditions, I fixed it by adding a currentIndex variable that tracks the number of drawn elements. When it reaches the grid limit, I stop adding new lines.
+
 ### Week 01 Homework Links
 - Name: Yaakulya [Week 1 Homework: Swift Basics – Variables, Loops, and Functions](https://github.com/yaakulya123/molab-2025-01-Yaakulya)
 - [Week 1 Playground Code](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
