@@ -32,6 +32,14 @@ Time spent: 4 Hours
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
 ----
+### Day 5: Conditional Views and View Composition  
+
+Today, I explored **conditional views** and **view composition** in SwiftUI. Conditional views allow you to show or hide views based on certain conditions, making your UI dynamic and responsive. For example, using an `if` statement inside a `ViewBuilder` (like a `VStack` or `Button`) lets you conditionally include or exclude views. In one example, I created a `VStack` that displays a welcome message if the user is logged in (`isLoggedIn` is `true`) or a login button if they aren’t. This approach is incredibly useful for creating adaptive interfaces that respond to changes in state or user input.  
+
+I also learned about **view composition**, which is the practice of breaking down complex UIs into smaller, reusable components. Instead of writing a large block of code for a custom button, I created a reusable `CustomButton` view that accepts a `text` string and an `action` closure. This `CustomButton` can now be reused throughout the app, making the code cleaner and more maintainable. Another key concept was the use of the `@ViewBuilder` attribute, which allows you to create custom containers that accept multiple child views. For instance, I built a `Card` view that wraps its content in a styled container with padding, a white background, rounded corners, and a shadow. This `Card` view can be used to wrap any content, such as text or buttons, making it a versatile and reusable component. Now , I had a better understanding of how to create dynamic, reusable, and maintainable UIs using conditional views and view composition. .  
+
+
+
 ### Day 4: Understanding Views and Modifiers  
 
 Today, I focused on deepening my understanding of **views** and **modifiers** in SwiftUI, as outlined in the [Day 4 material](https://www.hackingwithswift.com/100/swiftui/4). Views are the building blocks of SwiftUI, and everything you see on the screen—text, buttons, images—is a view. I learned that views can be combined and nested to create complex layouts. For example, a `Text` view inside a `Button` view creates a clickable text element.  
