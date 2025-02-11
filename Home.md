@@ -15,7 +15,7 @@ Welcome to the content-2025-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
-- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- 02 yifan -- [birds?](https://github.com/ccyffan/molab-2025-spring/tree/main/week%203%20hw_bird%20face%20app/week%203%20hw_bird%20face%20app)
 - 04 Surya -- [Goal!](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_03)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - Rotel - [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
