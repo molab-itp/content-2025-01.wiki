@@ -16,4 +16,12 @@ I want to use 10print as a grass field, and put some birds on it.I added eyes to
 I use chat gpt to help me debug, for example:
 1. I attached the touch gesture only to the area where the birds were drawn. This meant that when user clicked or touched outside that area, the finger position wasn't updated. As a result, the birds' eyes always looked at the default (top-left) position. I then asked GPT and added a transparent, full-screen layer that captures touch gestures over the entire screen. Now, no matter where you click, the finger position updates correctly, and the birds' eyes follow your finger.
 
+Notes: 
+UIKit, UIScreen，GeometryReader
+Write references and intros in README
+break out into several Views to manage bigger projects
+
+
 About final ideas...🤔
+
+## Week 4 SWIFT UI & Audio
