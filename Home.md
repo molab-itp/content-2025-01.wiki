@@ -71,7 +71,7 @@ Welcome to the content-2025-01 wiki!
 
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
-- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+- 01 Arya-Bansal -- [hi](https://github.com/stark11275/molab-2025-01-arya/tree/main/week%2001/MyPlayground.playground)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
