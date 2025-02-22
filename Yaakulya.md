@@ -32,8 +32,11 @@ Time spent: 4 Hours
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
 ----
+### Day 19: Working with Codable and JSON  
 
+Today, I focused on **Codable** and how to work with **JSON**. Codable is a protocol that makes it easy to encode and decode data, and I used it to parse JSON data into Swift structs. I started by creating a simple `User` struct that conforms to `Codable`, with properties like `name`, `email`, and `age`. Then, I wrote a function to decode JSON data into an instance of the `User` struct. It felt like magic when the JSON string turned into a fully-fledged Swift object!  Next, I tried encoding data back into JSON. I created a `User` instance, converted it to JSON using `JSONEncoder`, and printed the result. This was super useful for understanding how data can be sent to or received from a server. I also experimented with nested JSON structures and learned how to handle optional values and custom coding keys.  
 
+One challenge was dealing with errors during decoding, like missing keys or invalid data types. I used `do-try-catch` to handle these gracefully and provide meaningful error messages. By the end of the day, I felt confident working with `Codable` and JSON, which are essential for building apps that interact with APIs or save structured data. 
 
 ### Day 18: Exploring @StateObject and Data Persistence  
 
