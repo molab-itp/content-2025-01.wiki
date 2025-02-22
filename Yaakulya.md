@@ -32,6 +32,64 @@ Time spent: 4 Hours
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
 ----
+
+
+
+### Day 18: Exploring @StateObject and Data Persistence  
+
+Today, I explored **@StateObject** and how it differs from `@ObservedObject` and I learned that `@StateObject` is used to create and manage an observable object within a view, ensuring it stays alive for as long as the view exists. This is perfect for managing data that belongs to a specific view. I created a simple `Counter` class with a `@Published` property for the count, and used `@StateObject` to initialize it in my view. Every time I tapped a button to increment the count, the UI updated automatically. Next, I focused into **data persistence** using `UserDefaults`. I built a small app that saves a user’s name to `UserDefaults` and retrieves it when the app relaunches. It was satisfying to see the data persist even after closing and reopening the app! I also learned about the limitations of `UserDefaults`—it’s great for small amounts of data, but for larger datasets, something like Core Data might be better.   
+
+### Day 17: Understanding @ObservedObject and @Published  
+
+Today, I dug into **@ObservedObject** and **@Published**, two key tools for managing data in SwiftUI. I learned how to use `@ObservedObject` to connect a view to an external class that holds data. I created a simple `User` class with a `@Published` property for the name, and when the name changed, the UI automatically updated. It felt like magic! I also tried binding the `@Published` property to a `TextField`, so typing in the field updated the class property directly. One thing that clicked was how `@ObservedObject` helps keep views clean by moving data logic outside of them. By the end of the day, I felt more confident managing data in SwiftUI, and I’m excited to use these tools in bigger projects.  
+
+
+### Day 16: Working with TabView  
+
+Today, I learned about **TabView** in SwiftUI, which lets us create tab-based navigation in an app. As explained in the [Day 16 material](https://www.hackingwithswift.com/100/swiftui/16), I built a simple app with three tabs: Home, Explore, and Settings. Each tab had its own view, and switching between them felt smooth and intuitive. I customized the tab icons using SF Symbols and added labels to make the navigation clear. One thing I liked was how easy it was to set up—just wrap your views in a `TabView` and add the `.tabItem()` modifier. I also tried using a `PageTabViewStyle` to create a swipeable onboarding screen, which worked surprisingly well. By the end of the day, I felt comfortable using `TabView` to organize my app’s navigation, and I’m excited to use it in more projects.  
+
+
+### Day 15: Diving into Sheets and FullScreenCovers  
+
+Day 15 was  about **presenting new views**—like opening a new window in a app. I explored two ways to do this: **sheets** and **fullScreenCovers**. Sheets are like pop-up views that slide up from the bottom, perfect for quick tasks or forms. I created a button that opens a sheet with a simple form inside—super handy for things like login screens. Then, I tried `fullScreenCover`, which takes over the entire screen, ideal for immersive experiences like onboarding or settings. I loved how easy it was to dismiss these views using the `presentationMode` environment variable. It felt like magic! By the end of the day, I realized how much smoother and more professional these transitions make an app feel. Can’t wait to use them in my next project!  
+
+
+### Day 14: Exploring Alerts and Action Sheets  
+
+Today I learnt about **alerts** and **action sheets**—those little pop-ups that grab our attention! Following the [Day 14 material](https://www.hackingwithswift.com/100/swiftui/14), I learned how to show alerts and action sheets in response to user actions. Alerts are perfect for important messages, like confirming a delete action, while action sheets are great for presenting multiple options, like choosing a photo source. I created a simple app where tapping a button triggers an alert with "OK" and "Cancel" buttons, and another button shows an action sheet with options like "Take Photo" or "Choose from Library." It felt empowering to see how easy it is to add these interactive elements. I also realized how important they are for guiding users and preventing mistakes. By the end of the day, I felt more confident in handling user interactions thoughtfully, and I’m excited to use these tools in my future projects!  
+
+
+### Day 13: Working with Gestures in SwiftUI  
+
+Today was all about **gestures**—making apps interactive and responsive to user input! As covered in the [Day 13 material](https://www.hackingwithswift.com/100/swiftui/13), I learned how to detect and respond to gestures like taps, drags, and long presses. Using the `onTapGesture`, `onLongPressGesture`, and `gesture()` modifiers, I created interactive views. I also built a draggable card using the `DragGesture` modifier, which updates its position as the user drags it across the screen. I also combined gestures with animations to create a smooth, snapping effect when the card is released. One fun experiment was creating a custom slider using `DragGesture`, where the thumb moves along a track based on the user’s finger position. By the end of today, I felt confident adding gesture-based interactions to my apps, making them feel more intuitive and engaging for users.  
+
+
+### Day 12: More about Animations 
+
+Day 12 was all about bringing UIs to life with **animations**! Following the [Day 12 material](https://www.hackingwithswift.com/100/swiftui/12), I learned how to create smooth, declarative animations in SwiftUI. Using the `.animation()` modifier, I animated changes to view properties like opacity, position, and size. For example, I created a button that grows and changes color when tapped, all with just a few lines of code. I also explored implicit vs. explicit animations—implicit animations automatically animate state changes, while explicit animations (using `withAnimation`) give you more control over when and how animations occur. One highlight was creating a loading spinner using `rotationEffect` and `animation`, which made the UI feel more dynamic and polished. Today, I was amazed at how easy it is to add professional-looking animations to SwiftUI apps, and I’m excited to experiment with more complex animations in the future.  
+
+
+### Day 11: Understanding ScrollView and GeometryReader  
+
+Today was all about mastering **ScrollView** and **GeometryReader**, two powerful tools in SwiftUI for handling scrolling content and custom layouts. Initially, I started with `ScrollView`, which allows users to scroll through content that doesn’t fit on the screen. I created a vertical `ScrollView` with a `VStack` inside to display a long list of items, and a horizontal `ScrollView` with an `HStack` for a carousel-like effect. Next, I explored `GeometryReader`, which provides access to the size and position of a view’s container. This was particularly useful for creating custom layouts, like a progress bar that dynamically adjusts its width based on available space. One challenge was understanding how `GeometryReader` interacts with its parent view, but experimenting with examples helped clarify its behavior. By the end of Day 11, I had a solid grasp of how to use `ScrollView` and `GeometryReader` to build dynamic, scrollable, and responsive UIs.  
+
+
+### Day 10: Building Complex Layouts with Grids  
+
+On Day 10, I dove into creating **complex layouts** using **grids** in SwiftUI. Grids are incredibly powerful for organizing content in rows and columns, and I learned how to use the `LazyVGrid` and `LazyHGrid` views to build flexible and efficient layouts. For example, I created a photo gallery using `LazyVGrid` with adaptive column sizes, ensuring the layout looks great on different screen sizes. I also experimented with fixed and flexible grid items, which allowed me to control the spacing and alignment of content precisely. One key takeaway was how `LazyVGrid` and `LazyHGrid` only render visible items, making them highly performant for large datasets. By the end of Day 10, I felt confident using grids to design complex, responsive layouts, and I’m excited to apply this knowledge to real-world projects.  
+
+
+### Day 9: Working with Lists and Dynamic Data  
+
+Today, I explored how to work with **lists** and **dynamic data**. Lists are a fundamental component for displaying collections of data, and I learned how to create them using the `List` view. For example, I built a list that displays an array of strings, with each item rendered as a `Text` view. I also learned how to make lists dynamic by using the `ForEach` view, which allows you to iterate over a collection and create views for each item. Additionally, I discovered how to add swipe-to-delete functionality to lists using the `.onDelete()` modifier. By the end of Day 9, I had a solid understanding of how to create and manage lists! 
+
+
+### Day 8: Creating Custom Views and Modifiers  
+
+I just learned how to create **custom views** and **custom modifiers**. Custom views allow you to break down complex UIs into smaller, reusable components. For example, I created a `CustomButton` view that encapsulates a button’s style and behavior, making it easy to reuse throughout the app. I also explored **custom modifiers**, which let you bundle multiple modifiers into a single, reusable method. For instance, I created a `TitleStyle` modifier that applies a specific font, color, and padding to a `Text` view. This not only reduces code duplication but also makes the UI more consistent. By the end of Day 8, I had a solid grasp of how to create and use custom views and modifiers, which are essential for building scalable and maintainable SwiftUI apps.  
+
+
+
 ### Day 7: Working with State and Binding  
 
 Today, I focused on **state management** in SwiftUI, specifically the `@State` and `@Binding` property wrappers, as covered in the [Day 7 material](https://www.hackingwithswift.com/100/swiftui/7). The `@State` property wrapper is used to declare mutable state within a view, allowing SwiftUI to automatically update the UI when the state changes. For example, I created a `Toggle` that updates a `@State` variable called `isOn`, and the UI dynamically reflected the toggle’s state. I also learned about `@Binding`, which allows you to share state between views. For instance, I created a child view that accepted a `@Binding` property, enabling it to modify a `@State` variable from its parent view. This is particularly useful for creating reusable components that need to interact with external state. By the end of Day 7, I had a clear understanding of how `@State` and `@Binding` work together to manage data flow in SwiftUI, making it easier to build dynamic and interactive UIs.  
@@ -43,7 +101,7 @@ Today, I explored **forms** and **navigation** in SwiftUI. Forms are a powerful 
 
 ### Day 5: Conditional Views and View Composition  
 
-Today, I explored **conditional views** and **view composition** in SwiftUI. Conditional views allow you to show or hide views based on certain conditions, making your UI dynamic and responsive. For example, using an `if` statement inside a `ViewBuilder` (like a `VStack` or `Button`) lets you conditionally include or exclude views. In one example, I created a `VStack` that displays a welcome message if the user is logged in (`isLoggedIn` is `true`) or a login button if they aren’t. This approach is incredibly useful for creating adaptive interfaces that respond to changes in state or user input.  
+Just now I explored **conditional views** and **view composition** in SwiftUI. Conditional views allow you to show or hide views based on certain conditions, making your UI dynamic and responsive. For example, using an `if` statement inside a `ViewBuilder` (like a `VStack` or `Button`) lets you conditionally include or exclude views. In one example, I created a `VStack` that displays a welcome message if the user is logged in (`isLoggedIn` is `true`) or a login button if they aren’t. This approach is incredibly useful for creating adaptive interfaces that respond to changes in state or user input.  
 
 I also learned about **view composition**, which is the practice of breaking down complex UIs into smaller, reusable components. Instead of writing a large block of code for a custom button, I created a reusable `CustomButton` view that accepts a `text` string and an `action` closure. This `CustomButton` can now be reused throughout the app, making the code cleaner and more maintainable. Another key concept was the use of the `@ViewBuilder` attribute, which allows you to create custom containers that accept multiple child views. For instance, I built a `Card` view that wraps its content in a styled container with padding, a white background, rounded corners, and a shadow. This `Card` view can be used to wrap any content, such as text or buttons, making it a versatile and reusable component. Now , I had a better understanding of how to create dynamic, reusable, and maintainable UIs using conditional views and view composition. .  
 
@@ -69,7 +127,6 @@ Today, I explored how to work with images in SwiftUI and learned about the power
 Modifiers were a major focus today. These are methods that you chain onto views to change their appearance or behavior. For example, adding `.resizable()` to an `Image` view makes it scale to fit its container, and `.frame(width: 100, height: 100)` sets its size. I also experimented with modifiers like `.cornerRadius(10)` to round the corners of an image and `.shadow(radius: 5)` to add a drop shadow. Another useful modifier was `.clipShape()`, which allows you to clip an image into shapes like circles or rectangles. For example, `.clipShape(Circle())` turns an image into a circular avatar.  
 
 I also learned about the `overlay()` and `background()` modifiers, which let you layer additional views on top of or behind a view. For instance, adding a `Text` overlay to an image creates a caption effect. By the end, I felt comfortable using images and modifiers to create visually appealing and dynamic UIs. These tools are incredibly versatile, and I’m excited to see how they can be combined with other SwiftUI features to build even more complex designs.  
-
 
 
 
