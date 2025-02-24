@@ -1,5 +1,22 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 04 Homework
+
+- SwiftUI app that incorporates time and/or audio playback
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/04_swiftui.md#homework-week04)
+
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+
 ## Week 03 Homework
 
 - work on swift fundamentals
@@ -12,17 +29,17 @@ Welcome to the content-2025-01 wiki!
 
 **Week 03 Homework Links**
 
-- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
+- Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-0013-nickname/week03)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
-- 02 yifan -- [birds?](https://github.com/ccyffan/molab-2025-spring/tree/main/week%203%20hw_bird%20face%20app/week%203%20hw_bird%20face%20app)
-- 04 Surya -- [Goal!](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_03)
+- yifan -- [birds?](https://github.com/ccyffan/molab-2025-spring/tree/main/week%203%20hw_bird%20face%20app/week%203%20hw_bird%20face%20app)
+- Surya -- [Goal!](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_03)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - Rotel - [To the Beatmakers](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/hw3)
 - Prisha - [Bezier Flower](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week3Assignment)
 - Yaakulya - [Slash Design](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
 - Taskin - [Random Design](https://github.com/TaskinRe/Molab-2025/blob/main/Week3/week03.playground/Contents.swift)
-  > - At first, I had problem with seeing the image, Initially I had forgotten to write import playground and that caused me error in     generating the image. Later, the image was coming in a very small dimension, could be because of the frame size. After checking on the [Resource](https://www.hackingwithswift.com/quick-start/swiftui/how-to-provide-relative-sizes-using-geometryreader), I found a function called Geometry Reader that can be used as an alternative without giving an exact frame size. This solved my problem of the small image. I also added a `.onAppear` for debugging. 
+  > - At first, I had problem with seeing the image, Initially I had forgotten to write import playground and that caused me error in generating the image. Later, the image was coming in a very small dimension, could be because of the frame size. After checking on the [Resource](https://www.hackingwithswift.com/quick-start/swiftui/how-to-provide-relative-sizes-using-geometryreader), I found a function called Geometry Reader that can be used as an alternative without giving an exact frame size. This solved my problem of the small image. I also added a `.onAppear` for debugging.
 
 ## Week 02 Homework
 
