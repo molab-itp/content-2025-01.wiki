@@ -107,6 +107,16 @@ Learned about classes and how they're different from structs in Swift. Classes h
 
 I was familiar with inheritance, initialization, and overriding. Deinitializing was a new concept but a very straightforward one that's helpful for tracking. The idea of a class being a reference type was also new to me, but I understood quickly how copying between classes changed the underlying pot of data they shared. A lot of learning Swift is learning what's good for memory (classes refer to spots in memory, can change) vs. what is not ideal (structs needing to be unique and each take up a chunk of memory). 
 
+***
 
+## 2/19/2025 – did day 13 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned about protocols and extensions. Reminded me a lot of interfaces and implementations from Java and OOPs. Key difference is that they work together in a more clear and powerful cross-application way.
+
+***
+
+## 2/21/2025 – did day 14 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
+
+Learned about optionals and nil coalescing. I'll need to learn more about these but I somewhat understand how they're used to prevent apps crashing in case data does not cooperate (which it often does in real applications).
 
 ***
