@@ -1,3 +1,12 @@
+### Week 04 Homework Link
+
+Project Link : 
+
+- Initially, only the local time was updating dynamically, while world clocks were static. Used `@State private var currentTime = Date()` and a `Timer` to update all clocks. Each city’s time zone was applied dynamically using `TimeZone(identifier:)` to ensure accurate updates.
+
+- Faced a Swift type mismatch error (`Bool` vs `Void`) when trying to toggle play/pause using the ternary operator. Rewrote `togglePlayback()` function using an explicit `if-else` statement instead of `isPlaying ? player.play() : player.pause()`, ensuring smooth audio control without type conflicts. 
+
+
 ### Week 03 Homework Links 
 
 Project Link: [Click Here](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
