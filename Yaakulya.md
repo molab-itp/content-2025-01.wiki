@@ -15,6 +15,14 @@ Project Link: [Click Here](https://github.com/yaakulya123/molab-2025-01-Yaakulya
 
 - Initially, the pattern kept clearing and restarting, which wasn’t what I wanted. I struggled to find a way to stop drawing once the grid was full. After testing different conditions, I fixed it by adding a `currentIndex` variable that tracks the number of drawn elements. When it reaches the grid limit, I stop adding new lines.
 
+### Week 02 Homework: 
+
+Project Link:  [Animals + BatMan Logo](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week2/MyPlayground.playground/Contents.swift)
+
+- Initially ASCII files were not loading as expected, but I fixed by ensuring that all `.txt` files were placed inside the `Resources` folder in the Playground package.
+- There was an Syntax error in `print("Failed to load ASCII image: \(filename)\" )` , took a lot of time to figure out the logic but realized that syntax is incorrect so I fixed incorrect escape sequence by removing unnecessary backslashes.
+- Helpful Resource:[ASCII Art Batman Collection](https://www.asciiart.eu/comics/batman) – This page was very useful for ASCII archives, I've taken batman ASCII image from here!
+
 ### Week 01 Homework Links
 - Name: Yaakulya [Week 1 Homework: Swift Basics – Variables, Loops, and Functions](https://github.com/yaakulya123/molab-2025-01-Yaakulya)
 - [Week 1 Playground Code](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week1/Week01.playground/Contents.swift)
