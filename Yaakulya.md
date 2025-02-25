@@ -1,6 +1,6 @@
 ### Week 04 Homework Link
 
-Project Link : [World Clocl Music](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week4/Week4_AudioHW/Week4_AudioHW)
+Project Link : [World Clock Music](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week4/Week4_AudioHW/Week4_AudioHW)
 
 - Initially, only the local time was updating dynamically, while world clocks were static. Used `@State private var currentTime = Date()` and a `Timer` to update all clocks. Each city’s time zone was applied dynamically using `TimeZone(identifier:)` to ensure accurate updates.
 
