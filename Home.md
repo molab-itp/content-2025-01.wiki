@@ -16,7 +16,7 @@ Welcome to the content-2025-01 wiki!
 - 06 rotel -- [DillaBes](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/dillabes_hw4)
   > - In AlbumView, background gets chaotic when I press play on sound. Seems to be stack multiple instances of background. How to avoid?
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 08 Taskin -- [Mindful Meditation](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Week_06%20Assignmnet)
 
 ## Week 03 Homework
 
