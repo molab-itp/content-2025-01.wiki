@@ -17,6 +17,8 @@ Welcome to the content-2025-01 wiki!
   > - In AlbumView, background gets chaotic when I press play on sound. Seems to be stack multiple instances of background. How to avoid?
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
 - 08 Taskin -- [Mindful Meditation](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Week_06%20Assignmnet)
+  > - Major challenge was ensuring that the timer reset worked properly. Initially, resetting the timer did not revert the displayed time or stop the audio. This was fixed by properly invalidating the existing timer, resetting timeRemaining to the set duration, and ensuring the audio player stopped and restarted as needed. 
+  > - Another common mistake encountered was the confusion between @EnvironmentObject and @ObservedObject. In some cases, @ObservedObject was mistakenly used, causing the views not to update properly when the MeditationSession properties changed. 
 
 ## Week 03 Homework
 
