@@ -6,9 +6,8 @@ My favorite mobile app is Duolingo or Elevate. I liked their UX and it's easy to
 
 I still need to think a bit for my final project but I want to work on apps that can be used for accessibility and learning. 
 
-Here I have been developing my notion page with a bit of details of what I learn during the course, I plan to make it more structured to publish as an all in one stop for swift programming. As a learner, I am enjoying my time learning swift. 
- 
-[Taskin's Swift Journey ](https://www.notion.so/iOS-development-1a73063f1a208052bbfcda416e41e56b) 
+
+_Here I have been developing my notion page with a bit of details of what I learn during the course, I plan to make it more structured to publish as an all in one stop for swift programming. As a learner, I am enjoying my time learning swift. [Taskin's Swift Journey](https://www.notion.so/iOS-development-1a73063f1a208052bbfcda416e41e56b)_
 
 ## Day 1: Introduction to Swift and iOS Development 
 
@@ -59,9 +58,6 @@ func greet(name: String) -> String {
 }
 print(greet(name: "Alice"))
 ```
-
-- Functions can return values and take parameters.
-- String interpolation is done using `\()`.
 
 ### **3. Control Flow and Loops**
 
@@ -245,3 +241,118 @@ struct ContentView: View {
 
 ---
 
+## Day 04 to Day 07: Working on Homework Solutions and Learning
+
+I worked on understanding _Function declaration, parameters, return values_.
+
+Today, I explored how functions work in Swift, focusing on function declaration, parameters, and return values. I referred to [Swift by Sundell](https://www.swiftbysundell.com/articles/the-power-of-loops-in-swift/) to understand structured programming and how Swift enforces type safety through explicit parameter and return types. I also started learning about functions in Swift using [Apple’s Swift Documentation](https://developer.apple.com/documentation/swift/functions). A function in Swift is a reusable block of code that performs a specific task. According to Apple’s documentation, “Functions are self-contained chunks of code that perform a specific task.”
+
+I implemented a function createFlowerArt(petalSize:) to generate a flower pattern using emojis. This function accepts an integer petalSize to control the structure of the flower. Writing this function helped me understand how functions work with parameters and return values. The function returns a string representing the flower art. 
+
+### Exploring what are the differences between swift and python? 
+
+Today, I explored how loops and functions work in Swift while drawing comparisons with Python. In Swift, functions are declared using the func keyword, followed by the function name, parameters, return type, and body. For example, my function createFlowerArt(petalSize:) takes an integer argument and returns a string representation of a flower using loops and emoji characters. In Python, functions are defined using def, and indentation is crucial instead of curly braces {} used in Swift. Both languages allow parameters and return values, but Swift enforces type safety, meaning I must explicitly define parameter and return types, whereas Python dynamically handles types.
+
+Loops in Swift work similarly to Python but have some key differences. A for loop in Swift uses for i in 0..<petalSize {}, which is similar to Python’s for i in range(petal_size):, but Swift’s range operator (..<) is exclusive, meaning it doesn’t include the upper bound, while Python’s range() function does by default. Additionally, Swift requires explicit variable declarations (var or let), whereas Python dynamically assigns values. One similarity is that both languages use loops to iterate over sequences, such as strings and lists. Coming from Python, I found Swift’s strict typing challenging but beneficial for preventing runtime errors. 
+
+### Summarying Up: 
+
+Type Enforcement in Swift: Unlike Python, Swift enforces static typing, which required explicit type declarations when defining functions and variables.
+
+Loop Syntax Differences: Swift uses ..< for exclusive ranges and ... for inclusive ranges, whereas Python's range() excludes the upper bound by default.
+
+String Manipulation Approaches: Python allows direct string repetition using *, whereas Swift relies on String(repeating:count:).
+
+**_Building upon my understanding of functions, I explored loops to generate text-based patterns. Using Swift’s for loops and the String(repeating:count:) method, I created a flower-like structure:_**
+
+`let petalSize = 5`
+`var flowerArt = ""`
+`for i in 0..<petalSize {`
+    `flowerArt += String(repeating: " ", count: petalSize - i)`
+    `flowerArt += String(repeating: "*", count: i * 2 + 1) + "\n"`
+`}`
+`print(flowerArt)`
+
+This implementation required careful manipulation of spaces and characters to ensure alignment. The loop iterates from 0 to petalSize, generating petals with spaces for symmetry.
+
+I referred to [Hacking with Swift](https://www.hackingwithswift.com/read/0/3/strings-in-swift) for my knowledge of string concatenation and formatting. Swift allows seamless string manipulation:
+
+`var message = "Swift is "`
+`message += "powerful!"`
+`print(message)  // Output: Swift is powerful!`
+
+In my implementation, I used += for concatenation to build flowerArt dynamically. Newline characters (\n) to structure the output.
+String(repeating: " ", count:) to adjust spacing for visual alignment. Very easy to understand and very basic. Didn't face any challenges yet. I felt aligning the petals required precise space management and the `PlaygroundPage.current.liveView = label`enabled visualization in a Swift Playground. 
+
+## Second Week: Day 08_Day 10 
+
+## Documentation in Github/Notion: 
+
+### **Markdown Guide – Improving Documentation**
+
+Since documenting my progress is an essential part of learning, I refer to the [*[Markdown Guide](https://www.markdownguide.org/)*](https://www.markdownguide.org) to structure my notes effectively. Using proper Markdown syntax, I improved the readability of my learning journal by formatting code snippets, creating headings, and organizing my reflections neatly. This also helped in preparing my class wiki page with well-structured notes and explanations. 
+
+## Study from resources: 
+
+Optional Binding – Understanding Safe Unwrapping
+
+Optionals were initially challenging, but through practice, I became more comfortable with optional binding techniques like if let and guard let. These methods ensure that values are safely unwrapped before being used, reducing runtime errors. For instance, I applied guard let in a function that loads text from a file, ensuring that the file path exists before proceeding. This proactive approach to handling missing values helped me write safer and more predictable code.
+
+Unwrap App – [Reinforcing Concepts Through Practice](https://apps.apple.com/us/app/unwrap/id1440611372)
+
+To test my understanding, I used the Unwrap app, which provided interactive exercises and quizzes on Swift basics. The hands-on approach reinforced key topics such as loops, optionals, and error handling. The instant feedback helped me correct mistakes and solidify my grasp on Swift’s syntax. Through coding challenges, I improved my ability to write clean and efficient Swift functions, especially in handling optional values and iterating over collections. 
+
+Day 11- Day 14: 
+
+## Homework Solving: 
+
+_The task was to create a 1024x1024 image using ASCII text-based techniques or UI rendering methods._
+
+Researched how ASCII image generation works and implemented my own version by iterating over pixel data and mapping brightness to symbols.To load an ASCII text file from our class resource/sample app's bundle in Swift, I used the url(forResource:withExtension:) method provided by the Bundle class. This method retrieves the file URL for the specified resource, allowing us to access and read its contents.
+
+Once I successfully loaded the ASCII text, the next challenge was converting it into a renderable image. I decided to use NSAttributedString for text styling and UIGraphicsImageRenderer for image rendering. I struggled with determining the correct image dimensions. The solution was to use boundingRect(with:options:context:) to dynamically calculate the text’s size before rendering. 
+
+
+
+## Handling Deprecated Methods
+
+While working with file reading, I encountered a warning stating that String(contentsOf:) was deprecated in iOS 18. To resolve this, I referred to Apple’s latest [Swift documentation](https://developer.apple.com/documentation/swift/string) and updated my code to use String(contentsOf:encoding:), which is the recommended approach for loading text files now. I asked Chatgpt to teach me about this difference and how to use it in my code. This helped me ensure future compatibility and avoid potential runtime issues.
+
+Improving Error Handling in File Loading
+
+Initially, I did not handle errors properly when trying to read a file, which made debugging difficult. To address this, I referred to Hacking with Swift’s Error Handling Guide and learned about Swift’s do-catch blocks. I then modified my code to wrap the file loading process in a do-catch block so that any errors could be caught and printed, making debugging much easier. 
+
+I also tried to work more on graphics. To begin, I explored how Swift handles image rendering, particularly through Core Graphics and SwiftUI. My main challenge was understanding how to dynamically create and manipulate images rather than just displaying static ones. Through Apple’s official documentation on Core Graphics ([docs.swift.org](https://developer.apple.com/documentation/coregraphics/)), I learned that UIGraphicsImageRenderer is a memory-efficient way to generate images programmatically. This was crucial because working with large image sizes (1024x1024 pixels) can quickly consume resources.
+
+I experimented with drawing simple shapes and patterns using CGContext. Initially, I struggled with setting up the correct coordinate system, but after some testing, I realized that UIKit uses a flipped coordinate system (origin at the top-left), whereas Core Graphics typically uses a bottom-left origin. Adjusting for this was necessary to ensure my drawings appeared as expected. 
+
+## Day 15-17:
+
+### _Working More on Image Rendering_
+
+While starting to do my work, one of the first roadblocks was forgetting to import PlaygroundSupport, which resulted in the image not rendering correctly in the Swift Playgrounds environment. Through SwiftUI documentation and video tutorials, I realized that PlaygroundPage.current.setLiveView() is necessary for interactive previews. 
+
+This time, I used ChatGpt to learn faster. I also used ChatGPT to clarify complex SwiftUI concepts. When I first started working with Canvas in SwiftUI, I struggled to understand how the drawing context worked. ChatGPT also helped me refactor and optimize my SwiftUI code. For example, in my initial version, I was manually defining colors in an array. I asked ChatGPT, "How can I make my color selection more dynamic?" and learned about using Swift’s built-in .random() with predefined SwiftUI colors. Instead of just searching for pre-existing examples, I experimented with different questions like, 
+
+"How does SwiftUI’s Canvas differ from using Shape structs?"
+"What’s the best way to apply color fills and strokes in Canvas?" 
+
+
+
+## Day 17-20: 
+
+Today, I encountered issues displaying the generated ASCII image in my Xcode playground. Initially, I forgot to import PlaygroundSupport, which resulted in an error preventing the image from rendering. This was a simple fix, but it reinforced the importance of ensuring that all necessary frameworks are imported at the start of a Swift file.
+
+Once I resolved that issue, I noticed that the image was rendering at an unexpectedly small size. At first, I suspected the issue was related to how I set up the UIImageView’s frame. However, after reviewing resources like Hacking with Swift, Apple’s SwiftUI documentation, and online SwiftUI discussions, I learned about an alternative approach: using GeometryReader. This SwiftUI view allows flexible sizing without needing to specify an exact frame size, which helped solve the scaling issue.
+
+Additionally, I incorporated .onAppear in my SwiftUI code to aid debugging, allowing me to confirm when the image rendering process was completing successfully. A useful video I found on Xcode tips and SwiftUI debugging (from [this playlist](https://www.youtube.com/watch?v=oNAj6aIU7tk&list=PL8seg1JPkqgEM8oeVghYq_-Go1pVhTGko&index=2)) gave me insights into better debugging techniques. 
+
+Additionally, I experimented with LinearGradient to enhance the visual aesthetics by creating a vibrant background. Another important learning moment came when I worked with Canvas to draw random shapes within a grid structure. Referencing Hacking with Swift and GitHub repositories showcasing SwiftUI examples, I understood how to use Path for drawing lines, circles, and rotated rectangles while randomly assigning colors.
+
+To further solidify my understanding, I explored project-based learning resources like Hacking with Swift and its 100 Days of SwiftUI challenge, which provided practical exercises for implementing UI components effectively. 
+
+
+
+
+
+ 
