@@ -25,5 +25,5 @@ break out into several Views to manage bigger projects
 About final ideas...🤔
 
 ## Week 4 SWIFT UI & Audio
-<img width="547" alt="截屏2025-03-01 下午10 50 05" src="https://github.com/user-attachments/assets/0200ca7e-3173-4157-9cbf-254b8c6375d7" />
+<img width="200" alt="截屏2025-03-01 下午10 50 05" src="https://github.com/user-attachments/assets/0200ca7e-3173-4157-9cbf-254b8c6375d7" />
 finished linkedin learning
