@@ -26,7 +26,7 @@ Welcome to the content-2025-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
-- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 02 yifan -- [white noise](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/week4assignment)
 - 03 Prisha -- [Songs and Samples](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week4Assignment)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
 - 05 arnie -- [time&audio](https://github.com/arnavpatel82/molab-arnavpatel82/tree/main/week04)
@@ -109,7 +109,7 @@ Welcome to the content-2025-01 wiki!
 - Your Name/pseudonym -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
 - 01 Arya-Bansal -- [hi](https://github.com/stark11275/molab-2025-01-arya/tree/main/week%2001/MyPlayground.playground)
-- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+- 02 yifan -- [random birdie](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Week%201%20assignment/MyPlayground.playground)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
 
 - Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift)
