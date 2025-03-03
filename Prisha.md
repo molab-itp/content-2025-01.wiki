@@ -22,8 +22,6 @@ Worked through this one slowly. Error handling took up most of the time and defi
 ### Day 9
 It took me two days to do Day 9. Closures are really hard. Definitely need to review this concept a lot more. Checkpoint 5 also took me a long time to get done.
 
-### Day 10
-
 ***
 ## [Developer Tutorials](https://developer.apple.com/tutorials/swiftui)
 
@@ -32,3 +30,13 @@ This was hugely helpful in understanding how to work with a SwiftUI file. Starti
 
 ### Drawing and animation
 Worked through drawing with Bezier curves, and learned gradients. Definitely want more practice with them! A little confused on addCurve(to: ) vs addQuadCurve(to: ) methods
+
+***
+## Working with Sound
+My goal for the final is to have a comprehensive audio app that can be used for DJing. I'm going to try each week to incorporate audio into the assignment.
+
+### Week 4 - Songs and Samples Project
+This project helped me with getting started on audio. I created a side-by-side view of two songs and manipulated their volumes. I used the AudioPlayer class from the AVFoundation library, which allows you to do simple playback but doesn't do any actual audio processing.
+
+### Week 5 - Roll and Reverb
+This week I worked with the AVAudioEngine, which is also in the AVFoundation library. The AudioEngine is more complex and allows for audio processing and manipulation, so I adapted the Seismometer project by using the MotionDetector class to map roll and pitch to reverb and delay. I'm not super comfortable with AudioEngine yet, but this was a good first pass. I'm more comfortable with visuals and writing code for the View files now, and feeling good about Button UI, Text, H/V/ZStacks. 
