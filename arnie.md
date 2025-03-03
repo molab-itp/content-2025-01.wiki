@@ -1,5 +1,6 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
+note: currently cleaning up the week1,2,3 assignments, will add before next class
 ***
 
 ## Week 05
@@ -8,7 +9,7 @@ LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 **Class assignments:**
 
 ## Week 04
-**Personal Learning:**
+**Personal Learning:** catching up with the basics of switchUI, think I'm grasping the fundamentals but still need to work on it
 
 **Class assignments:** https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week04
 
