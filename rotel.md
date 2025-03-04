@@ -10,8 +10,7 @@ My favorite mobile app is Solitaire. I find it very relaxing while traveling and
 
 
 ## if you have a concept for a final project write a short description
-TBD!
-
+I want to make a basketball game. A player can dribble, move around, and shoot. At first, I want to make a practice mode. Then, I want to play 1-on-1 versus an AI/CPU. Ultimately, a 3-on-3 game with passing and set plays would be the dream, but I don't think I'll get that far by the end of this course.
 
 ***
 ## 1/21/2025 – did first 2 days of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
@@ -119,4 +118,6 @@ Learned about protocols and extensions. Reminded me a lot of interfaces and impl
 
 Learned about optionals and nil coalescing. I'll need to learn more about these but I somewhat understand how they're used to prevent apps crashing in case data does not cooperate (which it often does in real applications).
 
+## 2/28/2025 - 3/2/2025 - did Week 05 Homework 
+Made a basketball scoreboard and 3D spinning basketball with SceneKit.
 ***
