@@ -6,7 +6,7 @@ LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 ## Week 05
 **Personal Learning:**
 
-**Class assignments:**
+**Class assignments:** updated past hw
 
 ## Week 04
 **Personal Learning:** catching up with the basics of switchUI, think I'm grasping the fundamentals but still need to work on it
