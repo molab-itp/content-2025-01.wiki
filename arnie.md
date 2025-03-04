@@ -1,6 +1,6 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
-note: currently cleaning up week3
+
 ***
 
 ## Week 05
@@ -16,7 +16,7 @@ note: currently cleaning up week3
 ## Week 03
 **Personal Learning:** I have completed day 1-12 of 100 days of swift. some features seem a bit different from js/python but overall I think I get it. I think I just need to build up coding muscle memory through projects and the assignments, and I will be good to go.
 
-**Class assignments:**
+**Class assignments:** https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week03/week03
 
 ## Week 02
 **Personal Learning:** I just refactored one of the UIrender files (render fill) to draw through looping through an array with colour names
