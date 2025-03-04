@@ -15,7 +15,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](https://github.com/arnavpatel82/molab-2025-01-arnie)
 - 06 rotel -- [Hoop Dreams](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week05-HW-basketball-v1)
 - 07 Yaakulya -- [User Profile Storage](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week5/Week5_Storage/Week5_Storage/ContentView.swift)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
+- 08 Taskin -- [Title of homework](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/week%2005)
 
 ## Week 04 Homework
 
