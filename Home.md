@@ -54,7 +54,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-03-nickname/week03)
 - yifan -- [birds?](https://github.com/ccyffan/molab-2025-spring/tree/main/week%203%20hw_bird%20face%20app/week%203%20hw_bird%20face%20app)
 - Surya -- [Goal!](https://github.com/kickingkeys/Molab-2025-SN/tree/main/Assignment_03)
-- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 05 arnie -- [Title of homework](https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week04)
 - Rotel - [To the Beatmakers](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/hw3)
 - Prisha - [Bezier Flower](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week3Assignment)
 - Yaakulya - [Slash Design](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week3/SlashDesign_Week3/SlashDesign_Week3)
