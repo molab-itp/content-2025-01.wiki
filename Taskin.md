@@ -356,7 +356,10 @@ To further solidify my understanding, I explored project-based learning resource
 
 Started to learn more about the view state, addressing how to encapsulate view-specific data within app’s view hierarchy to make the views reusable. I started to learn how to add custom fonts into the Xcode projects, resources taken from [apple documentation applying-custom-fonts-to-text](https://developer.apple.com/documentation/swiftui/applying-custom-fonts-to-text/) 
 
-Found this good article on Medium while searching about Navigation Stack, [NavigationStack vs NavigationView in SwiftUI] (https://blog.stackademic.com/navigating-the-future-understanding-navigationstack-vs-navigationview-in-swiftui-4fb144132e87) 
+Found this good article on Medium while searching about Navigation Stack, [NavigationStack vs NavigationView in SwiftUI] (https://blog.stackademic.com/navigating-the-future-understanding-navigationstack-vs-navigationview-in-swiftui-4fb144132e87) Learned about App Storage while working on the Week 05 homework, App Storage is mainly a storage that saves user data even after the app is closed (persists between launches). 
+
+Stores values in UserDefaults (Apple’s built-in key-value storage).
+Ideal for small data like usernames, preferences, theme settings.
 
 
 
