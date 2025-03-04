@@ -110,7 +110,7 @@ Welcome to the content-2025-01 wiki!
 
 - 01 Arya-Bansal -- [hi](https://github.com/stark11275/molab-2025-01-arya/tree/main/week%2001/MyPlayground.playground)
 - 02 yifan -- [random birdie](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Week%201%20assignment/MyPlayground.playground)
-- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week01)
+- 05 arnie -- [Title of homework](https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week01/MyPlayground.playground)
 
 - Rotel - [My Name](https://github.com/ryrotella/molab-2025-01-rotel/blob/main/week%2001/textArtWeek1.playground/Contents.swift)
 
