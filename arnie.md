@@ -1,6 +1,6 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
-note: currently cleaning up the week1,2,3 assignments, will add before next class
+note: currently cleaning up week3
 ***
 
 ## Week 05
