@@ -1,3 +1,13 @@
+### Week 05 Homework Link
+
+Project Link : 
+
+- At first, persistent user data (username, profile color, avatar) wasn’t synchronizing correctly across views, resulting in inconsistent displays upon login. Resolved this by using individual `@AppStorage("key")` declarations in each view and leveraging SwiftUI bindings so that updates in one view immediately propagated to all dependent views.
+
+- Experienced abrupt and unsmooth UI transitions when toggling login/logout states due to insufficient animation configuration. Overcame this by wrapping state changes within `withAnimation { ... }` blocks and applying `.transition()` and `.animation()` modifiers on key UI elements, which yielded a cohesive and fluid user experience.
+
+
+
 ### Week 04 Homework Link
 
 Project Link : [World Clock Music](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week4/Week4_AudioHW/Week4_AudioHW)
