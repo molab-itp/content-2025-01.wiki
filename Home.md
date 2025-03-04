@@ -28,7 +28,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
 - 02 yifan -- [white noise](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/week4assignment)
 - 03 Prisha -- [Songs and Samples](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week4Assignment)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week04)
+- 04 Surya -- [Bellows](https://github.com/kickingkeys/Bellows)
 - 05 arnie -- [time&audio](https://github.com/arnavpatel82/molab-arnavpatel82/tree/main/week04)
 - 06 rotel -- [DillaBes](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/dillabes_hw4)
   > - In AlbumView, background gets chaotic when I press play on sound. Seems to be stack multiple instances of background. How to avoid?
