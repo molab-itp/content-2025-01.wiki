@@ -1,6 +1,6 @@
 ### Week 05 Homework Link
 
-Project Link : 
+Project Link : [Week 5 Assignment](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week5/Week5_Storage/Week5_Storage/ContentView.swift) 
 
 - At first, persistent user data (username, profile color, avatar) wasn’t synchronizing correctly across views, resulting in inconsistent displays upon login. Resolved this by using individual `@AppStorage("key")` declarations in each view and leveraging SwiftUI bindings so that updates in one view immediately propagated to all dependent views.
 
