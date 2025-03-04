@@ -19,11 +19,11 @@ note: currently cleaning up the week1,2,3 assignments, will add before next clas
 **Class assignments:**
 
 ## Week 02
-**Personal Learning:**
+**Personal Learning:** I just refactored one of the UIrender files (render fill) to draw through looping through an array with colour names
 
-**Class assignments:**
+**Class assignments:** https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week02/MyPlayground.playground
 
 ## Week 01
-**Personal Learning:**
+**Personal Learning:** wasn't present for this class
 
-**Class assignments:**
+**Class assignments:** https://github.com/arnavpatel82/molab-2025-01-arnie/tree/main/week01/MyPlayground.playground
