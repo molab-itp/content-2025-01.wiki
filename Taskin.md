@@ -352,6 +352,10 @@ Additionally, I experimented with LinearGradient to enhance the visual aesthetic
 To further solidify my understanding, I explored project-based learning resources like Hacking with Swift and its 100 Days of SwiftUI challenge, which provided practical exercises for implementing UI components effectively. 
 
 
+Day 25: March 03
+
+Started to learn more about the view state, addressing how to encapsulate view-specific data within app’s view hierarchy to make the views reusable. I started to learn how to add custom fonts into the Xcode projects, resources taken from [apple documentation applying-custom-fonts-to-text](https://developer.apple.com/documentation/swiftui/applying-custom-fonts-to-text/) 
+
 
 
 
