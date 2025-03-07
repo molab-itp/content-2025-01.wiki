@@ -1,5 +1,19 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 06 Homework
+
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/06_data.md#homework-week06)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
