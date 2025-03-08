@@ -59,6 +59,150 @@ Time spent: 4 Hours
 - I'm not sure if this will be my final idea, but I’d love to create an app for solo and budget travelers. The app would help users find cheap flight deals, offer smart packing suggestions based on trip length, weather, and planned activities, provide real-time safety alerts about areas to avoid, and connect solo travelers nearby with similar interests, like hiking, exploring or photography.
 
 ----
+### Day 44: Enhancing Navigation with Programmatic Control and State Restoration  
+
+Today, I explored **programmatic navigation in SwiftUI**, focusing on using `NavigationStack` and `NavigationPath` to create more **dynamic and flexible navigation flows**. I also learned how to **save and restore navigation state**, ensuring users can continue where they left off even after closing the app. These concepts are essential for handling deep linking, multi-screen workflows, and persistent user navigation.  
+
+Instead of relying solely on `NavigationLink`, I implemented **programmatic navigation**, allowing navigation to happen **without direct user interaction**. By using a `@State` variable for the path, I dynamically pushed and popped views from the navigation stack, giving me more control over user flow. This method is especially useful in cases where **users need to be redirected after login or when specific app events trigger navigation**.  To improve navigation efficiency, I used **NavigationPath**, which allows for **handling complex data structures dynamically**. Instead of hardcoding destinations, I stored mission IDs inside the navigation stack, making it possible to **navigate directly to a specific mission page dynamically**. This approach is particularly effective for apps with **list-based navigation**, where users browse large datasets and need to access details efficiently.  
+
+Another critical feature I implemented was **returning to the root view programmatically**. By clearing the `NavigationPath`, I was able to pop all views at once and **reset the navigation state instantly**. This technique is particularly useful in logout functionalities or when an onboarding flow needs to restart after completion. Instead of requiring multiple manual navigation steps, users can be sent back to the home screen with a single action.  I also worked on **saving and restoring navigation state using Codable**. By encoding and decoding `NavigationPath`, I ensured that when users reopened the app, they could **resume exactly where they left off** instead of being sent back to the starting screen. This feature is incredibly important for apps with **deep navigation structures**, such as e-commerce platforms where users might browse multiple product categories before making a purchase.  Today’s work on **programmatic navigation and state restoration** reinforced the importance of structuring navigation efficiently for real-world applications. Using `NavigationPath` instead of hardcoded links makes apps more **scalable and dynamic**, while state restoration improves user experience by **maintaining continuity across sessions**. 
+
+
+### Day 43: More into Navigation  
+
+Today, I started **Project 9**, which focuses on navigation in SwiftUI. Navigation is a crucial part of app development, allowing users to transition between different views and access structured content efficiently. I explored **NavigationLink**, `NavigationStack`, and `navigationDestination()` to build a more modern and scalable navigation system in SwiftUI.  
+
+#### Key Takeaways:  
+
+- **Using NavigationLink for Basic Navigation:**  
+  I implemented `NavigationLink`, which creates tappable elements that push new views onto the navigation stack. This works well for **static lists** and simple navigation flows.  
+
+- **Replacing NavigationView with NavigationStack:**  
+  Previously, `NavigationView` was the standard for handling navigation, but in **iOS 16+, NavigationStack** is preferred as it provides more flexibility and scalability for deep navigation paths.  
+
+- **Handling Dynamic Destinations with `navigationDestination()`:**  
+  Instead of nesting `NavigationLink` inside list items, I used `navigationDestination()` to specify which view should open for a particular data type. This approach is **better for handling dynamic data-driven navigation**, such as opening detailed pages from a list.  
+
+- **Managing Large Navigation Structures:**  
+  By structuring navigation properly with `NavigationStack` and `navigationDestination()`, I made it **easier to maintain deep link navigation paths**, ensuring the app remains responsive and user-friendly.  
+
+#### Reflections:  
+
+Navigation plays a **critical role** in enhancing user experience. One of the biggest challenges was ensuring that the navigation worked seamlessly across different screens while keeping the code clean. Switching to `NavigationStack` made navigation **more predictable and manageable**, especially when handling **deep linking and programmatic navigation**. Going forward, I will incorporate **best practices for navigation in my SwiftUI projects**, ensuring that users can move through apps smoothly while maintaining a well-structured codebase.  
+
+
+
+
+### Day 42: Wrapping Up the Moonshot Project  
+
+Today, I completed the **Moonshot project**, which involved final refinements, improving the UI, and ensuring smooth navigation between views. This project helped solidify my understanding of **custom layouts in SwiftUI, Codable data handling, and advanced view customization**.  
+
+#### Key Takeaways:  
+
+- **Refining List Layouts:** I adjusted the way the list of missions and astronauts was displayed using **LazyVStack** inside `ScrollView`. This optimized performance while keeping the layout responsive.  
+- **Navigation Enhancements:** I improved the app's navigation by implementing `NavigationStack` instead of `NavigationView`, ensuring a more scalable approach for handling deeper navigation paths.  
+- **Customizing Views with GeometryReader:** I further leveraged `GeometryReader` to adjust the way images and text dynamically resized based on screen size, making the UI more adaptive.  
+- **Using Codable Efficiently:** The project reinforced how to work with `Codable` structs to decode JSON efficiently, especially when dealing with complex data structures like astronauts and their missions.  
+
+#### Reflections:  
+
+This project pushed me to **think critically about UI design, data handling, and user experience**. One of the biggest challenges was ensuring that the mission details were displayed in an **intuitive and visually appealing manner**. By using `containerRelativeFrame()` and adjusting view modifiers dynamically, I managed to create a cleaner and more adaptable layout. The Moonshot app was an **excellent exercise in merging SwiftUI principles with real-world app structuring**. Moving forward, I feel more confident in handling **larger projects that involve complex navigation, structured data, and dynamic layouts**.  
+
+
+### Day 41: Completing the Moonshot App  
+
+Today, I finalized the **Moonshot app** by incorporating additional views and establishing navigation between them. This process deepened my understanding of creating custom layouts in SwiftUI, particularly through the use of `containerRelativeFrame()` to precisely control view sizing.  
+
+#### Key Learnings:  
+
+- **Merging Data Structures:** I tackled the challenge of integrating separate data sets—astronaut and mission information—by merging `Codable` structs. This approach is transferable to various scenarios where combining distinct data sources is necessary.  
+
+- **Custom Layouts with `containerRelativeFrame()`:** Utilizing `containerRelativeFrame()` allowed me to define view sizes relative to their container, enabling more flexible and responsive designs.  
+
+- **Implementing `ScrollView`:** Incorporating `ScrollView` facilitated the display of content that exceeds the visible area, enhancing the user experience by allowing smooth scrolling through extensive information.  
+
+#### Reflections:  
+
+Taking the time to explore different design possibilities and refine layouts has proven invaluable in enhancing my SwiftUI skills. As astronaut John Glenn aptly said, *"I suppose the quality in an astronaut more powerful than any other is curiosity—they have to get to some place nobody's ever been."* Embracing this mindset has been instrumental in my learning journey. Completing the Moonshot app has not only solidified my understanding of SwiftUI's layout capabilities but also prepared me to tackle more complex projects in the future.  
+
+
+
+### Day 40: Building a Simple Expense Tracker  
+
+Today, I worked on building a **simple expense tracker** app in SwiftUI. Following the project, I started by creating a data model for expenses using a `struct` called `ExpenseItem` with properties like `name`, `type`, and `amount`. I then stored these items in an array using `@State` to manage the list of expenses. Next, I built a form to add new expenses using `TextField`, `Picker`, and `Button`. The form allowed users to input the expense name, select a category (like "Personal" or "Business"), and enter the amount. When the user tapped the "Add" button, the new expense was appended to the list using `append()`. I displayed the list of expenses using a `List` view, with each row showing the expense name, type, and amount. To make the UI more dynamic, I added a `NavigationView` and a `NavigationLink` to show a detail view when an expense was tapped. By the end of the day, I had a fully functional expense tracker app that could add, display, and manage expenses, and I’m excited to expand it with features like editing and deleting items!  
+
+
+### Day 39: Building a Custom Video Player  
+
+Today, I worked on building a **custom video player** in SwiftUI using `AVKit`. Following the Day 39 material], I started by importing the `AVKit` framework and creating an `AVPlayer` to handle video playback. I used `VideoPlayer` from SwiftUI to display the video on the screen, which made it easy to integrate video content into the app. Next, I added custom controls like a play/pause button, a slider for seeking, and a label to display the current time and duration. I used `@State` to manage the player’s state, such as whether it was playing or paused, and updated the UI dynamically based on these changes.  I also experimented with loading videos from both local resources and remote URLs. For remote videos, I used `URLSession` to fetch the video file and passed the URL to `AVPlayer`. By the end of the day, I had a fully functional custom video player with interactive controls, and I’m excited to use this in apps that require video playback, like tutorials or media players!  
+
+
+### Day 38: Building a Settings Screen with UserDefaults  
+
+Today, I worked on creating a **settings screen** that saves user preferences using `UserDefaults`. Following the day material, I started by designing a simple form with a `Toggle` for enabling notifications, a `TextField` for the user’s name, and a `Picker` for selecting a theme.  I used `UserDefaults` to save and retrieve these preferences. For example, I saved the state of the `Toggle` using `UserDefaults.standard.set(_:forKey:)` and retrieved it using `UserDefaults.standard.bool(forKey:)`. Similarly, I saved the user’s name and selected theme using `UserDefaults.standard.string(forKey:)` and `UserDefaults.standard.integer(forKey:)`. To make the app more dynamic, I used `@AppStorage` to bind the `Toggle`, `TextField`, and `Picker` directly to `UserDefaults`. This automatically saved and updated the preferences without needing extra code. By the end of the day, I had a fully functional settings screen that persisted user preferences across app launches, and I’m excited to use this in apps that require customizable user experiences!  
+
+
+### Day 37: Working with FileManager and File System  
+
+Today, I explored how to interact with the **file system** in SwiftUI using `FileManager`. Following the day material, I started by creating a simple app that lets users save and load text files. I used `FileManager` to get the app’s document directory path using `FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)`.  
+
+Next, I created a function to save a text file to the document directory. This involved converting the text to `Data` using `String.write(to:atomically:encoding:)` and writing it to a file at the specified path. I also built a function to load the text file back into the app by reading the file’s contents using `String(contentsOf:encoding:)`.  To make the app more interactive, I added a `TextField` for user input and buttons to save and load the text. I also displayed a list of saved files in the document directory using `FileManager.default.contentsOfDirectory(atPath:)`. By the end of the day, I had a fully functional app that could save, load, and manage text files, and I’m excited to use these skills in apps that require local file storage!  
+
+### Day 36: Building a Custom Video Player  
+
+Today, I worked on building a **custom video player** in SwiftUI using the `AVKit` framework. Following the material, I started by importing `AVKit` and creating a `VideoPlayer` view. I used `AVPlayer` to load a video file from the app’s bundle, and it felt like magic to see the video play on the screen!  Next, I added custom controls to the video player, such as a play/pause button and a slider to scrub through the video. I used `@State` to track the video’s playback status and `Timer` to update the slider’s position as the video played. I also added a full-screen toggle button using `presentationMode` to expand the video player to full screen.  One thing I learned was how to handle video playback events, like pausing when the view disappears or looping the video when it ends. By the end of the day, I had a fully functional custom video player and I’m excited to use this in projects like media players or tutorials!  
+
+
+### Day 35: Building a Searchable List  
+
+Today, I worked on creating a **searchable list** in SwiftUI, which allows users to filter items dynamically. Following the material, I started by creating a list of items, such as a list of fruits, using a `@State` variable to store the data. I then added a `TextField` at the top of the list to act as a search bar. Using the `.searchable()` modifier, I made the list searchable and connected it to a `@State` variable called `searchText`. As the user typed in the search bar, I filtered the list of items using the `filter()` method, comparing each item to the `searchText`. For example, I filtered the fruits list to only show items that contained the search text.  
+
+I also added a `debounce` effect using Combine’s `Debounce` publisher to delay the filtering until the user stopped typing, which improved performance and made the search feel smoother. By the end of the day, I had a fully functional searchable list that dynamically updated as the user typed! 
+
+
+
+### Day 34: Working with ScrollView and Lazy Stacks  
+
+Today, I explored how to use **ScrollView** and **Lazy Stacks** to build efficient and dynamic layouts. Following the Day Material, I started by creating a vertical `ScrollView` with a `VStack` inside to display a list of items. I added 100 `Text` views to the `VStack` and noticed that all views were rendered immediately, even if they weren’t visible on the screen. To improve performance, I replaced the `VStack` with a `LazyVStack`, which only renders views as they become visible. This made the app much faster and more efficient, especially with large datasets. I also experimented with `LazyHStack` to create a horizontal scrolling list, which worked perfectly for a photo gallery or carousel layout.  One thing I learned was how to use the `ScrollViewReader` to programmatically scroll to a specific item in the list. For example, I added a button that scrolled to the 50th item using `scrollTo(id:anchor:)`. By the end of the day, I had a solid understanding of how to use `ScrollView` and `Lazy Stacks` to build efficient and dynamic UIs, and I’m excited to apply these techniques in more complex projects!  
+
+
+
+### Day 33: Building a Custom Tab Bar  
+
+Today, I focused on creating a **custom tab bar** in SwiftUI to replace the default `TabView`. I started by designing a bottom bar with icons and labels for each tab. Using `HStack`, I arranged the tabs horizontally and added a `@State` variable called `selectedTab` to track the currently selected tab.  For the active tab, I added a custom indicator, like a small underline, using a `Rectangle` view with a fixed height and width. I used a conditional statement to change the color of the icon and text for the selected tab, making it visually distinct. To handle tab switching, I added a `Button` to each tab item that updated the `selectedTab` state. I also added a smooth transition between tabs by wrapping the tab content in a `Group` and using `.animation(.easeInOut)` to animate the changes. By the end of the day, I had a fully functional custom tab bar that looked sleek and worked seamlessly. 
+
+### Day 32: Working with Notifications  
+
+Today, I explored how to schedule and handle **local notifications** in SwiftUI. Following the day material, I started by requesting permission to send notifications using `UNUserNotificationCenter`. This involved calling `requestAuthorization(options:)` and handling the user’s response. Once permission was granted, I created a simple notification with a title, body, and sound.   Using `UNNotificationRequest`, I scheduled the notification to trigger after a specific time interval, like 5 seconds. It was satisfying to see the notification pop up on the screen exactly when expected! I also experimented with custom actions by adding buttons to the notification, such as "Snooze" and "Dismiss," and handling the user’s response in the app delegate. One thing I learned was how to handle notification taps by checking the `scene(_:openURLContexts:)` method in the `SceneDelegate`. By the end of the day, I had a solid understanding of how to integrate notifications into a SwiftUI app!
+
+### Day 31: Building a Weather App  
+
+Today, I decided to build a **weather app** to practice working with APIs and displaying real-time data. Following the Day 31 material, I started by fetching weather data from a public API using `URLSession`. It was exciting to see raw JSON data transform into a structured Swift object using the `Codable` protocol. I created a simple UI to display the weather information, including the temperature, weather condition, and an icon. Using `AsyncImage`, I loaded weather icons directly from the API, and it felt like magic to see them appear on the screen. I also added a `Refresh` button to fetch the latest data, which made the app feel more dynamic.  
+
+
+### Day 30: Exploring Advanced Animations  
+
+Today, I took my animations to the next level! I explored more advanced animation techniques in SwiftUI. I started by creating a `Spring` animation for a bouncing ball, adjusting the damping and response to make it feel more natural. It was fun to tweak the values and see how the ball’s movement changed.  Next, I experimented with `AnimatableModifier` to create custom animations. I built a progress bar that animated its width and color based on a progress value. Watching the bar grow and change color smoothly was incredibly satisfying. I also tried combining multiple animations, like rotating and scaling a view at the same time, which added a lot of polish to the UI.  
+
+
+### Day 29: Building a Simple Drawing App  
+
+Today, I got creative and built a **simple drawing app** in SwiftUI! I started by setting up a canvas where users could draw with their fingers. Using a `Path` and `Gesture` recognizers, I tracked the user’s touch movements and drew lines on the screen. It was fascinating to see the lines appear in real-time as I moved my finger around. Next, I added some customization options, like changing the line color and thickness. I used a `ColorPicker` and a `Slider` to let users adjust these settings, and it was satisfying to see the drawing update dynamically. I also added a "Clear" button to reset the canvas, which made the app feel more complete. One thing I realized is how powerful SwiftUI’s gesture system is for creating interactive experiences. By the end of the day, I had a fully functional drawing app, and it reminded me how fun it is to build something that lets users express their creativity. 
+
+### Day 28: Playing with Sounds and Haptics  
+
+Today, I decided to make my app a little more lively by adding **sounds** and **haptics**! Following the Day 28 material, I started by playing a sound effect when a button was tapped. Using the `AVFoundation` framework, I loaded a short "ding" sound and played it with `AVAudioPlayer`. It was surprisingly easy, and the sound made the app feel more interactive and fun. Next, I explored **haptics**—those little vibrations that make your phone feel alive. I used `UINotificationFeedbackGenerator` to create a success vibration when a task was completed, and `UIImpactFeedbackGenerator` for a subtle tap when a button was pressed. It was amazing how such small details could make the app feel so much more polished. One thing I realized is how sounds and haptics can enhance the user experience, making interactions feel more tangible and satisfying. By the end of the day, my app was buzzing and beeping like a little robot, and I couldn’t stop tapping buttons just to feel the vibrations!
+
+### Day 27: Building a Custom Camera View  
+
+I tackled something really exciting—building a **custom camera view** in SwiftUI! Following the the material I started by integrating the `AVFoundation` framework to access the device’s camera. I created a `UIViewControllerRepresentable` to bridge UIKit’s `AVCaptureSession` with SwiftUI, which felt like a great way to combine the power of both frameworks. Once the camera was set up, I added a shutter button to capture photos. It was thrilling to see the camera preview on the screen and snap a photo with just a tap! I also explored saving the captured photo to the user’s photo library using `UIImageWriteToSavedPhotosAlbum`, which worked seamlessly. One challenge was handling permissions for camera access, but using `AVCaptureDevice.requestAccess(for:)` made it manageable. By the end of the day, I had a fully functional camera app, and it reminded me how versatile SwiftUI can be when combined with UIKit.  
+
+
+### Day 26: Working with Maps and Location Data  
+
+Today, I explored how to integrate **maps** and **location data**. Following the [Day 26 material](https://www.hackingwithswift.com/100/swiftui/26), I started by adding a `Map` view to display a map on the screen. Using the `MapKit` framework, I was able to show a specific location by setting its coordinates. It felt like magic to see the map zoom in on a place I chose!   Next, I added annotations to the map to mark points of interest. I created a custom annotation view with a pin and a label, and it was satisfying to see them appear on the map. I also experimented with user interaction, like tapping an annotation to show more details. One thing I learned was how to request location permissions and display the user’s current location on the map. This involved using `CLLocationManager` and handling authorization status, which was a bit tricky but rewarding once it worked. In final, I felt confident using maps and location data in SwiftUI! 
+
+
 ### Day 25: Building a Multi-Screen App with Navigation  
 
 Today, I worked on building a **multi-screen app** using SwiftUI’s navigation tools. I created a simple app with a list of items that users could tap to view details on a new screen. I used `NavigationView` and `NavigationLink` to set up the navigation, and it felt intuitive to move between screens. I also added a custom back button to the detail view using the `navigationBarItems()` modifier, which gave me more control over the navigation bar. One thing I liked was how easy it was to pass data between views—I simply passed a `Binding` or `@State` variable to the detail view, and it updated seamlessly.  To make the app more interactive, I added a button on the detail screen that updated the item’s data, and the changes were reflected on the main list screen. By the end of the day, I had a mini fully functional multi-screen app, and it reminded me how powerful SwiftUI’s navigation system is for building complex UIs. I’m excited to use these skills in bigger projects!  
