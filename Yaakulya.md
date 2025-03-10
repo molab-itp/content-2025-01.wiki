@@ -1,3 +1,8 @@
+### Week 06 Homework 
+
+I worked on Week 4 and Week 5's unfinished features, now they are updated! 
+
+
 ### Week 05 Homework Link
 
 Project Link : [Week 5 Assignment](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week5/Week5_Storage/Week5_Storage/ContentView.swift) 
