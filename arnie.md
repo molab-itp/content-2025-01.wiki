@@ -1,7 +1,16 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
-
 ***
+
+## Week 07
+**Personal Learning:** 
+
+**Class assignments:**
+
+## Week 06
+**Personal Learning:**
+
+**Class assignments:** updated past hw
 
 ## Week 05
 **Personal Learning:**
