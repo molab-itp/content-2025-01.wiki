@@ -1,9 +1,10 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
-***
+### Final Project Concept: 
+
 
 ## Week 07
-**Personal Learning:** 
+**Personal Learning:** I am thinking about making an app to plan outfits and log and store existing clothes in a database. I also want to add a recognition feature to log outfits. You upload a photo of you wearing an outfit and it can recognise what you are wearing based on the clothes in the database. This will probably require integration of apple's computer vision library, and I am looking into this.
 
 **Class assignments:**
 
