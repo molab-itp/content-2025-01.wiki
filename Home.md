@@ -7,7 +7,7 @@ Welcome to the content-2025-01 wiki!
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
-- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
+- 03 Prisha -- [Synth Melodies](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week6Assignment)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 06 rotel -- [Basketball_v2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week06-HW-basketball-v2)
