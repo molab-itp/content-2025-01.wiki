@@ -8,7 +8,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 03 Prisha -- [Synth Melodies](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week6Assignment)
-- 04 Surya -- [Pomodoro](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Assignment_05Pomodoro)- running into build errors for some reason the music selection view and timerview are not rendering in the build - I think it might be a tabView structure issue but was'nt able to solve it 
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 06 rotel -- [Basketball_v2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week06-HW-basketball-v2)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
@@ -25,7 +25,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
+- 04 Surya -- [Pomodoro](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Assignment_05Pomodoro)- running into build errors for some reason the music selection view and timerview are not rendering in the build - I think it might be a tabView structure issue but was'nt able to solve it 
 - 05 arnie -- [Title of homework](https://github.com/arnavpatel82/molab-2025-01-arnie)
 - 06 rotel -- [Hoop Dreams](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week05-HW-basketball-v1)
 - 07 Yaakulya -- [User Profile Storage](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week5/Week5_Storage/Week5_Storage/ContentView.swift)
