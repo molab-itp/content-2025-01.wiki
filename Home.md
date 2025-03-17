@@ -1,5 +1,19 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 07 Homework
+
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+
 ## Week 06 Homework
 
 - enter required links below
@@ -25,7 +39,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week05)
-- 04 Surya -- [Pomodoro](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Assignment_05Pomodoro)- running into build errors for some reason the music selection view and timerview are not rendering in the build - I think it might be a tabView structure issue but was'nt able to solve it 
+- 04 Surya -- [Pomodoro](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Assignment_05Pomodoro)- running into build errors for some reason the music selection view and timerview are not rendering in the build - I think it might be a tabView structure issue but was'nt able to solve it
 - 05 arnie -- [Title of homework](https://github.com/arnavpatel82/molab-2025-01-arnie)
 - 06 rotel -- [Hoop Dreams](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week05-HW-basketball-v1)
 - 07 Yaakulya -- [User Profile Storage](https://github.com/yaakulya123/molab-2025-01-Yaakulya/blob/main/Week5/Week5_Storage/Week5_Storage/ContentView.swift)
