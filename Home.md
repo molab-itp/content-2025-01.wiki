@@ -40,8 +40,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 06 rotel -- [Basketball_v2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week06-HW-basketball-v2)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
-- 08 Taskin -- [Note Taking App(https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Week_06)
-
+- 08 Taskin -- [[Note Taking App](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Week_06)]
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
