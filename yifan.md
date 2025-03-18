@@ -36,8 +36,7 @@ I create an app allows users to extract dominant colors from selected images and
 Features:
 -Select images from your photo library
 -Extract 5 dominant colors from any image
--Display color information in hex and RGB formats
--Clean, intuitive UI with fullscreen support
+-Display color information in hex and RGB formats -instructed by GPT
 
 User Interface (SwiftUI):
 
