@@ -20,7 +20,7 @@ Welcome to the content-2025-01 wiki!
 - [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
-- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 02 yifan -- [Color Picker!](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Week7assignment)
 - 03 Prisha -- [Hearing Your Camera Roll](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week7Assignment)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
