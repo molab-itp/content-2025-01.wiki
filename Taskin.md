@@ -382,6 +382,9 @@ Creating generic save/load functions for reusability.
 
 Did a little bit of study on phase animator. A phase animator in SwiftUI is a technique that allows for smooth transitions between states by defining multiple intermediate phases. Unlike simple .animation() functions, which handle only one state change at a time, phase animators enable multi-step animations where UI elements transition through multiple predefined phases. One of the most interesting discoveries was how animations can be paused and resumed using UIViewPropertyAnimator. This is something I hadn't considered before—most of my animations had been linear and time-bound, meaning they would play once and finish. 
 
+Day 29: March 18
+
+Survived midterm week. couldn't study much for Swift, but we start today! went through my class mates's code and learned how to do image handling. 
 
 
 
