@@ -361,11 +361,11 @@ Found this good article on Medium while searching about Navigation Stack, [Navig
 Stores values in UserDefaults (Apple’s built-in key-value storage).
 Ideal for small data like usernames, preferences, theme settings.
 
-##Day 26: March 05
+### Day 26: March 05
 
 The Bubble Level app introduced me to working with the CoreMotion framework, which allows access to real-time accelerometer data. By analyzing x, y, and z-axis values, I understood how to measure the tilt of a device and translate it into a user-friendly visual indicator. The Seismometer app further extended this knowledge by interpreting motion data to detect vibrations. These exercises reinforced how sensors can be integrated into applications, and I learned how to efficiently process and visualize real-time motion data using SwiftUI.
 
-##Day 27: March 10
+### Day 27: March 10
 
 I expanded my knowledge by working with Core Data and Codable structs for structured and scalable data storage. Understanding how SwiftUI interacts with Core Data. I also explored file management techniques, particularly how to read and write JSON files using Swift’s Codable protocol. This is particularly useful for applications that handle structured data but don’t necessarily require a full database solution.
 
@@ -376,7 +376,11 @@ One of the most valuable skills I acquired was implementing data persistence usi
 Creating model structures that conform to both Identifiable and Codable
 Implementing custom encoding/decoding for @Published properties
 Using FileManager to interact with the file system
-Creating generic save/load functions for reusability
+Creating generic save/load functions for reusability.
+
+### Day 28: March 14
+
+Did a little bit of study on phase animator. A phase animator in SwiftUI is a technique that allows for smooth transitions between states by defining multiple intermediate phases. Unlike simple .animation() functions, which handle only one state change at a time, phase animators enable multi-step animations where UI elements transition through multiple predefined phases. One of the most interesting discoveries was how animations can be paused and resumed using UIViewPropertyAnimator. This is something I hadn't considered before—most of my animations had been linear and time-bound, meaning they would play once and finish. 
 
 
 
