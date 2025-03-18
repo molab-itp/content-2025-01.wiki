@@ -27,3 +27,28 @@ About final ideas...🤔
 ## Week 4 SWIFT UI & Audio
 <img width="200" alt="截屏2025-03-01 下午10 50 05" src="https://github.com/user-attachments/assets/0200ca7e-3173-4157-9cbf-254b8c6375d7" />
 finished linkedin learning
+
+## Week 5
+## Week 7
+I create an app allows users to extract dominant colors from selected images and displays them as color swatches
+<img width="407" alt="截屏2025-03-18 上午12 22 25" src="https://github.com/user-attachments/assets/872b445c-5279-4aa1-839f-2163130323c9" />
+
+Features:
+-Select images from your photo library
+-Extract 5 dominant colors from any image
+-Display color information in hex and RGB formats
+-Clean, intuitive UI with fullscreen support
+
+User Interface (SwiftUI):
+
+Built using SwiftUI for modern, declarative UI development
+Implemented GeometryReader for responsive layouts
+Used ZStack and ignoresSafeArea for proper fullscreen display
+Created custom color swatch components for clear information presentation
+
+Image Processing:
+
+Implemented pixel-level image analysis using CoreGraphics
+Developed color quantization algorithm to group similar color shades
+Used frequency analysis to identify dominant colors
+Processed images asynchronously on background threads for smooth UI experience
