@@ -22,7 +22,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
 - 02 yifan -- [Color Picker!](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Week7assignment)
 - 03 Prisha -- [Hearing Your Camera Roll](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week7Assignment)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 04 Surya -- [Legocam](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Assignment_06legocam)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
 - 06 rotel -- [Photo Graffiti](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week07-HW-photoGraffiti)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
