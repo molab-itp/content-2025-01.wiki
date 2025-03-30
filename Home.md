@@ -7,7 +7,7 @@ Welcome to the content-2025-01 wiki!
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
-- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
+- 03 Prisha -- [I'm trying some stuff it's a mess](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week8Assignment)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 06 rotel -- [Hand Detect Draw](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/08-handDetectDraw)
