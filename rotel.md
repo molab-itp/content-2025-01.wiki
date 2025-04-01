@@ -117,7 +117,71 @@ Learned about protocols and extensions. Reminded me a lot of interfaces and impl
 ## 2/21/2025 – did day 14 of [100 days of SwiftUI](https://www.hackingwithswift.com/100/swiftui)
 
 Learned about optionals and nil coalescing. I'll need to learn more about these but I somewhat understand how they're used to prevent apps crashing in case data does not cooperate (which it often does in real applications).
-
-## 2/28/2025 - 3/2/2025 - did Week 05 Homework 
-Made a basketball scoreboard and 3D spinning basketball with SceneKit.
 ***
+## 2/28/2025 - 3/2/2025 - did Week 05 Homework 
+Made a basketball scoreboard and 3D spinning basketball with SceneKit. Code is very messy and needs refactoring but I achieved a scoring system using App Storage. 
+***
+
+## 3/5/2025 - 3/11/2025 - did Week 06 Homework 
+Cleaned up my basketball scoreboard by refactoring code and implemented JSON to save data and sessions. Tweaked the 3D basketball marginally so that it could be seen on first view and have actual rotation interaction.
+
+***
+
+## 3/12/2025 - 3/18/2025 - did Week 07 Homework - Photo Graffiti
+
+Goal: Make an app where a user can upload photos and then draw over the photos
+
+-------------------------------------------------------------------------------
+
+Approach #1: Canvas + ColorPicker + PhotoPicker (NO AI)
+
+I started with importing code from [Drawing Together](https://developer.apple.com/documentation/groupactivities/drawing_content_in_a_group_session) and Instafilter (John Henry Thompson/Hacking with iOS) 
+
+The result is present in ContentView.swift. I wasn't quite satisfied as you have to start drawing below the image in order to draw over it. Also, anytime you change the line's color, it changes every line you've drawn before. 
+
+I saw this [article](https://levelup.gitconnected.com/swiftui-color-picker-2-ways-f825230f1569) mention a UIColorPickerViewController method of changing colors. This led me to change approach. 
+
+-------------------------------------------------------------------------------
+
+Approach #2: UIColorPickerViewController + UIViewControllerRepresentable, assisted by [Claude.AI](https://claude.ai/chat/4d621eea-b6c9-453a-8867-69760dd346c4)
+
+For the sake of time, I described my troubles to claude.ai and received the UIViewControllerRepresentable and a class structure setup for DrawingView and calling functions for each UI Element - buttons, slider, image, etc
+
+This took some time to tweak but proved to be more powerful and closer to the vision for my app. Unfortunately, it uses UIKit so I need to update in the future to more friendly SwiftUI.
+
+-------------------------------------------------------------------------------
+
+Further Additions in the future: adding stickers/other images into image, another color picker for the background, sending/sharing creations
+
+
+***
+
+## 3/19/2025 - 3/31/2025 - Spring Break + did Week 08 Homework
+
+[08-handDetectDraw](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/08-handDetectDraw)
+
+An app that uses Vision to map out hand poses. Users can change color and line width of drawings over a hand. I started by finding this code for inspiration. 
+
+[WWDC2020 - Detecting Hand Poses with Vision](https://developer.apple.com/documentation/vision/detecting-hand-poses-with-vision)
+
+Example for that--using UI Kit unfortunately--I discovered but chose not to incorporate with given time constraints.
+
+I found some good resources to set up Vision and Hand Pose in Swift, seen in project README. 
+
+In the future, I would like to add the ability to draw in real time with the captured Hand Pose. For now, I settled for adjusting the lines drawn on hands with a line width adjuster and color picker to see colors change on hands.
+
+
+***
+
+## 4/1/2025 - Final Project Ideas
+
+I really want to make a basketball game for my final project. I have not found one that provides a satisfying simulation of dribbling and shooting as one person. I know this is ambitious and only want to build a prototype which I can build further going forward.
+
+I need a backup idea in case this gets to be too much for this semester. I have been doing a lot of code around drawing, but I do not think I will keep following that path, as that's been pretty well covered by other developers. 
+
+
+
+
+
+
+ 
