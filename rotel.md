@@ -175,7 +175,7 @@ In the future, I would like to add the ability to draw in real time with the cap
 
 ## 4/1/2025 - Final Project Ideas
 
-I really want to make a basketball game for my final project. I have not found one that provides a satisfying simulation of dribbling and shooting as one person. I know this is ambitious and only want to build a prototype which I can build further going forward.
+I really want to make a basketball game for my final project. I have not found one that provides a satisfying simulation of dribbling and shooting as one person. In particular, I am curious if the seisometer can work in capturing dribble physics. I know this is ambitious and only want to build a prototype which I can build further going forward.
 
 I need a backup idea in case this gets to be too much for this semester. I have been doing a lot of code around drawing, but I do not think I will keep following that path, as that's been pretty well covered by other developers. 
 
