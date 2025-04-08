@@ -1,3 +1,9 @@
+### Final Project Dashboard 
+
+![image](https://github.com/user-attachments/assets/0f185aa4-d685-42ed-afde-8380107a9770)
+
+
+
 ### Week 06 Homework 
 
 I worked on Week 4 and Week 5's unfinished features, now they are updated! 
