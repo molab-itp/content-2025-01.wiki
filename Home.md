@@ -20,7 +20,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 03 Prisha -- [Saving EQ Settings](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week9Assignment)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 04 Surya -- [chatroom](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/96a2a9abaebc6a5d3bfc332b7cea465e8867b065/Assignment_09simplechat)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 06 rotel -- [Youtube Gallery](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week09-YoutubeGallery)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
