@@ -395,6 +395,20 @@ HealthGuard addresses critical gaps in healthcare by combining state-of-the-art 
 
 Built for iOS using SwiftUI, HealthGuard integrates advanced features such as real-time medical transcription, secure medical record management, QR code-based health profiles, and AI-driven guidance to empower users with accessible, life-saving health information. 
 
+1. Medical Transcription
+During doctor visits, the app records conversations and turns speech into written text. It also simplifies complicated medical terms so that everyone can understand what’s being discussed. The recorded audio and transcriptions are stored securely.
+
+2. Medical Record Management
+Users can upload, organize, and view their medical documents easily. HealthGuard keeps a central record of your health history while protecting your personal information using industry-standard encryption methods.
+
+3. QR Code Health Profile
+With just one tap, you can generate a QR code that contains your key health information, like allergies, blood type, and current medications. This QR code can be quickly shared with healthcare providers, especially in emergencies.
+
+4. Health Guidance
+By simply entering symptoms or setting medication reminders, the app offers clear instructions and recommendations. HealthGuard helps you stay on track with your health routine and remind you when it’s time to take your medications.
+
+Started with UI designing and kind of done with Ideation. 
+
 
 
  
