@@ -1,9 +1,21 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 10 Homework
+
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/10_multi.md#homework-week10)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+
 ## Week 09 Homework
 
-- enter required links below
-- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/09_multi.md#homework-week09)
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/09_multi.md#homework-week09)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
@@ -16,8 +28,7 @@ Welcome to the content-2025-01 wiki!
 
 ## Week 08 Homework
 
-- enter required links below
-- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/08_video.md#homework-week08)
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/08_video.md#homework-week08)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
@@ -30,8 +41,7 @@ Welcome to the content-2025-01 wiki!
 
 ## Week 07 Homework
 
-- enter required links below
-- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
 - 02 yifan -- [Color Picker!](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Week7assignment)
@@ -44,8 +54,7 @@ Welcome to the content-2025-01 wiki!
 
 ## Week 06 Homework
 
-- enter required links below
-- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/06_data.md#homework-week06)
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/06_data.md#homework-week06)
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
