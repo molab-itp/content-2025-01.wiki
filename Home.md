@@ -11,7 +11,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 08 Taskin -- [Final_Project_Try](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project)
 
 ## Week 09 Homework
 
