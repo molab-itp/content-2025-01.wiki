@@ -180,6 +180,11 @@ I really want to make a basketball game for my final project. I have not found o
 I need a backup idea in case this gets to be too much for this semester. I have been doing a lot of code around drawing, but I do not think I will keep following that path, as that's been pretty well covered by other developers. 
 
 ***
+## 4/1 - 4/8 - Week 9 HW 
+
+[Youtube Gallery](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week09-YoutubeGallery)
+
+***
 ## 4/8/2025 - Final Project Idea 2
 
 I want to make a house design/staging app using [RoomPlan](https://developer.apple.com/documentation/roomplan/providing-custom-models-for-captured-rooms-and-structure-exports) - want to display floorplans and view each in 3D - scan a room and be able to redecorate - good for house and scene design - be able to see 3d models with clients - notate with sticky notes with a to-scale model - create a scan of model that you can edit/annotate/decorate - each scan as its own item - menu format like Netflix - contact data, save buyers to a specific floorpan
