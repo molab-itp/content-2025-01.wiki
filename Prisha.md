@@ -7,6 +7,10 @@ Pinterest! I love pretty pictures
 ## Final Project Concept
 A storage app that can scan barcodes and identify items, then store them in a database. Meant to be an alternative to Sortly.
 
+OR
+
+A DJ app for beginners that has a modular board where users can learn the basics of mixing by exploring effects individually.
+
 ***
 ## 100 Days of Swift UI
 
