@@ -1,5 +1,19 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 09 Homework
+
+- enter required links below
+- [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/09_multi.md#homework-week09)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+
 ## Week 08 Homework
 
 - enter required links below
@@ -8,7 +22,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 03 Prisha -- [I'm trying some stuff it's a mess](https://github.com/prishajain-23/molab-2025-01-prisha/tree/main/Week8Assignment)
-- 04 Surya -- [Progress](https://github.com/molab-itp/content-2025-01/wiki/Surya-(@kickingkeys))
+- 04 Surya -- [Progress](<https://github.com/molab-itp/content-2025-01/wiki/Surya-(@kickingkeys)>)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 06 rotel -- [Hand Detect Draw](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/08-handDetectDraw)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
@@ -41,6 +55,7 @@ Welcome to the content-2025-01 wiki!
 - 06 rotel -- [Basketball_v2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week06-HW-basketball-v2)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week06)
 - 08 Taskin -- [[Note Taking App](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Week_06)]
+
 ## Week 05 Homework
 
 - incorporate one of the class demos into your navigation app
