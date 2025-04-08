@@ -387,5 +387,14 @@ Day 29: March 18
 Survived midterm week. couldn't study much for Swift, but we start today! went through my class mates's code and learned how to do image handling. 
 
 
+## Final Project: 
+
+Overview
+
+HealthGuard addresses critical gaps in healthcare by combining state-of-the-art speech-to-text technology, secure document handling, and innovative data sharing with intelligent, personalized health insights. The app is particularly designed to help underserved communities, reduce medical errors, and streamline patient-provider communication—all while prioritizing data security and user privacy through HIPAA-compliant practices. 
+
+Built for iOS using SwiftUI, HealthGuard integrates advanced features such as real-time medical transcription, secure medical record management, QR code-based health profiles, and AI-driven guidance to empower users with accessible, life-saving health information. 
+
+
 
  
