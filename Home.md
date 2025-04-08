@@ -7,7 +7,7 @@ Welcome to the content-2025-01 wiki!
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
-- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 04 Surya -- [chatroom](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/96a2a9abaebc6a5d3bfc332b7cea465e8867b065/Assignment_09simplechat)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
