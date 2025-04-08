@@ -22,7 +22,7 @@ Welcome to the content-2025-01 wiki!
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
-- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 06 rotel -- [Youtube Gallery](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week09-YoutubeGallery)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 
