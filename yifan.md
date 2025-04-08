@@ -58,6 +58,7 @@ for this week I tried to create a video filter, using my previous p5 as referenc
 
 ## Week 9
 Started final project ideation.
+
 I got some ideas, one is a boiling egg app:  a live visualization of how your egg "looks" inside during boiling and will receive haptic and visual alerts when it’s ready. Add ritual elements like music, color shifts, or ambient sounds to make boiling an egg feel meditative lol.
 
 The second one is based on the traditional Chinese Five Elements system (Wood, Fire, Earth, Metal, Water), this app suggests a "lucky color" each day to wear for your outfit. I check the Chinese lunar calendar (黄历) almost every day and pick outfit colors based on the elements each day. This app brings that personal ritual more minimal and easy to use.
