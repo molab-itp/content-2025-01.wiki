@@ -10,7 +10,7 @@ Welcome to the content-2025-01 wiki!
 - 04 Surya -- [chatroom](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/96a2a9abaebc6a5d3bfc332b7cea465e8867b065/Assignment_09simplechat)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
-- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
+- 07 Yaakulya -- [FireCards](https://github.com/yaakulya123/molab-2025-01-Yaakulya/tree/main/Week9/FireCards)
 - 08 Taskin -- [Final_Project_Try](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project)
 
 ## Week 09 Homework
