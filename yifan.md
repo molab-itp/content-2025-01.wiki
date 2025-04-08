@@ -3,6 +3,7 @@
 *started learning [LinkedIn Learning_Swift](https://www.linkedin.com/learning/swift-5-essential-training)and 100days of Swift UI.
 
 ## week 2 
+learning swift ui orz
 
 ## week 3 Swift UI
 Learning:
@@ -51,3 +52,13 @@ Implemented pixel-level image analysis using CoreGraphics
 Developed color quantization algorithm to group similar color shades
 Used frequency analysis to identify dominant colors
 Processed images asynchronously on background threads for smooth UI experience
+
+## Week 8
+for this week I tried to create a video filter, using my previous p5 as reference. Still debugging...also having some problem on loading the real time video.
+
+## Week 9
+Started final project ideation.
+I got some ideas, one is a boiling egg app:  a live visualization of how your egg "looks" inside during boiling and will receive haptic and visual alerts when it’s ready. Add ritual elements like music, color shifts, or ambient sounds to make boiling an egg feel meditative lol.
+The second one is based on the traditional Chinese Five Elements system (Wood, Fire, Earth, Metal, Water), this app suggests a "lucky color" each day to wear for your outfit. I check the Chinese lunar calendar (黄历) almost every day and pick outfit colors based on the elements each day. This app brings that personal ritual more minimal and easy to use.
+
+Those two are challenging, one incorporate lots of visual changes and sync the timer with the visual, one need calling a lunar calendar api or generate maybe sixty years using a Python script..?
