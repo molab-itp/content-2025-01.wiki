@@ -50,7 +50,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
 - 06 rotel -- [Photo Graffiti](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week07-HW-photoGraffiti)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week07)
+- 08 Taskin -- [Updated The Wiki Page](Link to your homework repo molab-2025-01-nickname/week07)
 
 ## Week 06 Homework
 
