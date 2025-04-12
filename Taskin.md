@@ -382,12 +382,33 @@ Creating generic save/load functions for reusability.
 
 Did a little bit of study on phase animator. A phase animator in SwiftUI is a technique that allows for smooth transitions between states by defining multiple intermediate phases. Unlike simple .animation() functions, which handle only one state change at a time, phase animators enable multi-step animations where UI elements transition through multiple predefined phases. One of the most interesting discoveries was how animations can be paused and resumed using UIViewPropertyAnimator. This is something I hadn't considered before—most of my animations had been linear and time-bound, meaning they would play once and finish. 
 
-Day 29: March 18
+### Day 29: March 18
 
 Survived midterm week. couldn't study much for Swift, but we start today! went through my class mates's code and learned how to do image handling. 
 
+### Day 30: March 20
 
-## Final Project: 
+I went back to study about the [Audio Kit ](https://github.com/AudioKit/Cookbook) that I didn't complete properly but felt important. I liked the modularity of this App. Every recipe sets up its own AudioKit engine using a simple node-based structure. For example, a basic oscillator signal chain looks like this:
+
+`let engine = AudioEngine()`
+`let oscillator = Oscillator()`
+`engine.output = oscillator` 
+
+The Reusable Components/ folder contains SwiftUI widgets (like waveform views, sliders, and buttons) that are shared across multiple recipes. This reduces redundancy and improves maintainability. These components are styled and coded to be platform-compatible and visually consistent. I had to learn more about MIDI, but I am not planning to work on any music based projects I moved forward with other modules. 
+
+### Day 31: March 21
+
+Had to catch up with the skipped parts. Week 08, Video Media
+
+This week my main Plan is to do practice some ideas that I have in my mind with Swift Images and Video. I reviewed the provided Instafilter project and, I carefully studied its implementation to understand how image selection and processing work in SwiftUI. The project uses PhotosPicker from the PhotosUI framework to enable users to select a photo and then process it using Core Image filters. I focused on the asynchronous loading aspect, which ensures that the UI remains responsive even when handling high-resolution images. By analyzing this code, I learned about Swift’s async/await mechanism and how it is effectively used to fetch image data without blocking the main thread.
+
+Next, I moved on to the PhotoPickBlender project provided by the professor. This project demonstrates blending two images using image segmentation with the Vision framework. In this assignment, the key component was the use of VNGeneratePersonSegmentationRequest to generate a segmentation mask for isolating the subject from the background. 
+
+
+
+
+
+## Final Project:
 
 Overview
 
