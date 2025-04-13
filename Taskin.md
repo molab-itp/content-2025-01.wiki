@@ -405,6 +405,9 @@ This week my main Plan is to do practice some ideas that I have in my mind with 
 Next, I moved on to the PhotoPickBlender project provided by the professor. This project demonstrates blending two images using image segmentation with the Vision framework. In this assignment, the key component was the use of VNGeneratePersonSegmentationRequest to generate a segmentation mask for isolating the subject from the background. 
 
 
+## Week 10: April 12
+
+Started to learn about Firebase and after the class, come to know firebase have released a new Firebase Studio Agent that can build an app with prompt, didnt check it out yet but would love to see how it works. I also checked the SpeakUp App to ;earn how is the transcribing working. 
 
 
 
