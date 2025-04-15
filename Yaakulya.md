@@ -3,7 +3,7 @@
 [Created a new repo and added project details there!](https://github.com/yaakulya123/DeepCure/tree/main)
 
 
-### Final Project Dashboard 
+### Final Project Dashboard - Week 10
 
 ![image](https://github.com/user-attachments/assets/0f185aa4-d685-42ed-afde-8380107a9770)
 
