@@ -73,7 +73,8 @@ Working on developing the full lunar calendar database, used a lot of time explo
 
 Will update more detailed progress record when have time.
 
-Project timeline:
+
+Project timeline planning:
 
 4.8-4.18 Project setup and basic learning, figure out the lunar calendar data behind it;Full ui design on Figma.
 
