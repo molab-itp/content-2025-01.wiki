@@ -64,3 +64,17 @@ I got some ideas, one is a boiling egg app:  a live visualization of how your eg
 The second one is based on the traditional Chinese Five Elements system (Wood, Fire, Earth, Metal, Water), this app suggests a "lucky color" each day to wear for your outfit. I check the Chinese lunar calendar (黄历) almost every day and pick outfit colors based on the elements each day. This app brings that personal ritual more minimal and easy to use.
 
 Those two are challenging, one incorporate lots of visual changes and sync the timer with the visual, one need calling a lunar calendar api or generate maybe sixty years using a Python script..?
+
+## Week 10
+did a little draft about the main page interface composition, the final will look better than that! 
+<img width="300" alt="截屏2025-04-15 上午9 45 14" src="https://github.com/user-attachments/assets/b6854d99-1b5d-41e1-9878-6a8ad170b0f6" />
+Working on developing the database, exploring two resources on git(https://github.com/OPN48/cnlunar)and(https://github.com/zqzess/openApiData）,learning "Objective-C Bridging" in swift, etc.Still debugging for a lot, using Claude as a helper.
+
+Will update more detailed progress record when have time.
+
+Project timeline:
+4.8-4.18 Project setup and basic learning, figure out the lunar calendar data behind it;
+4.19-4.22 Write the calculation logic, make sure it can work on 4.22's class;
+4.22-4.29 Finish the UI and Add simple animation effects, do a full test and fix the problem；
+4.29-5.6 final testings and done!
+
