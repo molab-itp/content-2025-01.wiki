@@ -1,5 +1,18 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 11 Homework
+
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/11_proposal.md#homework-week11)
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+
 ## Week 10 Homework
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/10_multi.md#homework-week10)
