@@ -6,6 +6,15 @@ I want to make an app where you create a 3D model of an interior room through an
 
 <img width="905" alt="Screenshot 2025-04-15 at 9 42 30 AM" src="https://github.com/user-attachments/assets/abb79106-5eb0-4818-b59f-9b48ab9c8dfb" />
 
+***
+
+Update: I made progress adding a dot in Scenekit after the model is created. I also created the gallery for each 3D model scan.
+
+![IMG_3454](https://github.com/user-attachments/assets/aa8627ae-331a-4f1d-88ea-1f3f5fc59c1f)
+
+It's not pretty currently, but it's good progress and validates that the basic functionality of what I'm going for is feasible. Next, I want to make the dot square like a sticky note, make the SceneKit view more user-friendly to rotate, bigger text in space, and a smoother process overall.
+
+***
 
 ## what programming languages have you used? how much?
 
