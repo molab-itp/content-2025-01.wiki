@@ -66,7 +66,7 @@ The second one is based on the traditional Chinese Five Elements system (Wood, F
 Those two are challenging, one incorporate lots of visual changes and sync the timer with the visual, one need calling a lunar calendar api or generate maybe sixty years using a Python script..?
 
 ## Week 10
-did a little draft about the main page interface composition, will do a detailed one! 
+Decided to continue doing the "lucky color" app, that suggests daily lucky colors for outfits based on the traditional Chinese Five Elements system. Did a little draft about the main page interface composition, will do a detailed one! 
 <img width="488" alt="截屏2025-04-15 上午9 45 14" src="https://github.com/user-attachments/assets/b6854d99-1b5d-41e1-9878-6a8ad170b0f6" />
 
 Working on developing the full lunar calendar database, used a lot of time exploring two resources on git( https://github.com/OPN48/cnlunar ) and ( https://github.com/zqzess/openApiData ） and learned what they are doing, also tried python but still debugging a lot at this time, while using Claude as a helper.
