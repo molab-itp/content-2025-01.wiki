@@ -1,3 +1,8 @@
+### Final Project Prototype - Week 11
+
+[Created a new repo and added project details there!](https://github.com/yaakulya123/DeepCure/tree/main)
+
+
 ### Final Project Dashboard 
 
 ![image](https://github.com/user-attachments/assets/0f185aa4-d685-42ed-afde-8380107a9770)
