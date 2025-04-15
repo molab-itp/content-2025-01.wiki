@@ -69,7 +69,7 @@ Those two are challenging, one incorporate lots of visual changes and sync the t
 did a little draft about the main page interface composition, will do a detailed one! 
 <img width="488" alt="截屏2025-04-15 上午9 45 14" src="https://github.com/user-attachments/assets/b6854d99-1b5d-41e1-9878-6a8ad170b0f6" />
 
-Working on developing the full lunar calendar database, used a lot of time exploring two resources on git(https://github.com/OPN48/cnlunar) and (https://github.com/zqzess/openApiData） and learned what they are doing,learned "Objective-C Bridging" in swift, etc. Still debugging a lot at this time, while using Claude as a helper.
+Working on developing the full lunar calendar database, used a lot of time exploring two resources on git( https://github.com/OPN48/cnlunar ) and ( https://github.com/zqzess/openApiData ） and learned what they are doing,learned "Objective-C Bridging" in swift, etc. Still debugging a lot at this time, while using Claude as a helper.
 
 Will update more detailed progress record when have time.
 
