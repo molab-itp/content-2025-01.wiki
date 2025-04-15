@@ -10,9 +10,9 @@ Welcome to the content-2025-01 wiki!
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
-- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 05 arnie -- [Title of homework](https://drive.google.com/drive/folders/17DtyPMdCkhKbPdMbsxAn2fUhLOOPkZDV?usp=share_link)
 - 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
-- 07 Yaakulya -- [DeepCure Prototype](https://github.com/yaakulya123/DeepCure/tree/main/DeepCure)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 
 ## Week 10 Homework
