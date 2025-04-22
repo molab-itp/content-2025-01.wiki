@@ -21,12 +21,12 @@ _Here I have been developing my notion page with a bit of details of what I lear
 
 ## What I Learned
 
-### 1. Setting Up the Development Environment**
+### 1. Setting Up the Development Environment
 
 - Installed **Xcode** and set up a new Swift playground.
 - first time working and seeing what is the difference between playground and project. 
 - Explored **Xcode Interface**: project navigator, editor, utilities panel, and debug console.
-- Learned how to use **Swift Playgrounds** to test small code snippets interactively.
+- Learned how to use Swift Playgrounds to test small code snippets interactively.
 - Professor helped to cloned my class GitHub repository and ran the initial sample project.
 
 ### **2. Basic Swift Syntax**
@@ -110,11 +110,10 @@ print(myCar.carDetails())
 Reference: Code from Chatgpt 
 I created a basic iOS app that increments a counter when a button is clicked. The steps:
 
-1. **Opened Xcode** and created a new **Single View App** project.
-2. **Designed UI** using Interface Builder:
+1. Opened Xcode and created a new Single View App project.
+2. Designed UI using Interface Builder:
     - Added a Label (`UILabel`) and a Button (`UIButton`).
     - Created constraints using Auto Layout.
-3. **Connected UI to Code:**
     - Used `@IBOutlet` to reference the label.
     - Used `@IBAction` to handle button clicks.
 
@@ -410,14 +409,29 @@ This week my main Plan is to do practice some ideas that I have in my mind with 
 
 Next, I moved on to the PhotoPickBlender project provided by the professor. This project demonstrates blending two images using image segmentation with the Vision framework. In this assignment, the key component was the use of VNGeneratePersonSegmentationRequest to generate a segmentation mask for isolating the subject from the background. 
 
+## Day 32: March 22
+
+As a part of my preparation to HackPrinceton, I wanted to use my ideas of the final project of this class. While working on this project, I spent a good amount of time learning how health-related APIs work — mainly Apple HealthKit, but I also looked into Fitbit and others out of curiosity. At first, it was honestly a bit overwhelming. HealthKit felt super closed off unless you really understood how to request the right data and structure your permissions properly. But once I got it working (especially step count, heart rate, and energy burned), it felt really powerful. Being able to pull actual health data from the device and then use it to trigger feedback or change the UI in real-time felt like building something genuinely responsive and meaningful.
+
+I also tested a few things on my iPad and realized that while Apple says HealthKit isn’t supported there, it sometimes still works — probably because of iCloud syncing or shared health data between devices. That was a cool discovery I didn’t expect. Looking into Fitbit's API gave me a broader idea of how third-party APIs work too — especially how data is fetched from the cloud using things like OAuth, which was very different from the on-device style of HealthKit.
+
+Overall, I feel like I understand a lot more now about how health data flows, what kinds of insights we can build from it, and what it means to build something that responds to a user’s activity in real time. It definitely made me think more about how I could apply this to future HCI projects — like designing nudges, visual feedback, or even interactive health dashboards that adapt to someone’s day.
 
 ## Week 10: April 12
 
 Started to learn about Firebase and after the class, come to know firebase have released a new Firebase Studio Agent that can build an app with prompt, didnt check it out yet but would love to see how it works. I also checked the SpeakUp App to ;earn how is the transcribing working. 
 
+## Week 10: April 13
+
+Tried the firebase agent, but it couldn't help much. So I went back to resources given by Professor to read and implement. I also worked with Firebase hands on to handle data on the backend. I used Firebase to store and sync user-related data, and I really liked how easy it was to set up authentication and real-time database updates. It saved me a lot of time, especially compared to setting up a full backend from scratch. The integration with SwiftUI wasn’t always perfect out of the box, but I got used to how Firebase handles listeners and data snapshots
+
+***
 
 
-## Final Project:
+
+# Final Project Documentation:
+
+***
 
 Overview
 
