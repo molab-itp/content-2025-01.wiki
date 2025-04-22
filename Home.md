@@ -11,7 +11,7 @@ Welcome to the content-2025-01 wiki!
 - 03 Prisha -- [Beauty Access Sorter](https://github.com/prishajain-23/beautyaccess-sorter/tree/main/BeautyAccessSorter)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 - 05 arnie -- [Title of homework](https://drive.google.com/drive/folders/17DtyPMdCkhKbPdMbsxAn2fUhLOOPkZDV?usp=share_link)
-- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 06 rotel -- [RoomScan Annotate 2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [DeepCure Prototype](https://github.com/yaakulya123/DeepCure/tree/main/DeepCure)
 - 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
 
