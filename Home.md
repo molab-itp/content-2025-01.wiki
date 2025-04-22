@@ -13,7 +13,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](https://drive.google.com/drive/folders/17DtyPMdCkhKbPdMbsxAn2fUhLOOPkZDV?usp=share_link)
 - 06 rotel -- [RoomScan Annotate 2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [DeepCure Prototype](https://github.com/yaakulya123/DeepCure/tree/main/DeepCure)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week03)
+- 08 Taskin -- [First Prototype of Final Project with Health Kit API](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project/Health_Final%20Project)
 
 ## Week 10 Homework
 
@@ -43,7 +43,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 06 rotel -- [Youtube Gallery](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week09-YoutubeGallery)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
+- 08 Taskin -- [Updated Study Journal] 
 
 ## Week 08 Homework
 
@@ -56,8 +56,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 06 rotel -- [Hand Detect Draw](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/08-handDetectDraw)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
-
+- 08 Taskin --  [Updated Study Journal] 
 ## Week 07 Homework
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
