@@ -85,8 +85,10 @@ Project timeline planning:
 4.29-5.6 final testings and done!
 
 ## Week 11 Daily Progress 
+
 4/15
 found this platform, exploring it:https://6tail.cn/calendar/api.html
+
 4/20
 I've successfully implemented the core functionality to calculate daily lucky colors based on Chinese Five Elements theory. The app correctly follows the generative cycle (Wood→Fire→Earth→Metal→Water→Wood) to recommend colors.
 Added a date picker allowing users to view lucky colors for any date.
