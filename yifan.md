@@ -93,6 +93,10 @@ found this platform, exploring it:https://6tail.cn/calendar/api.html
 I've successfully implemented the core functionality to calculate daily lucky colors based on Chinese Five Elements theory. The app correctly follows the generative cycle (Wood→Fire→Earth→Metal→Water→Wood) to recommend colors.
 Added a date picker allowing users to view lucky colors for any date.
 Next week will focusing on UI design.
+
+UI kit version：
 <img width="488" alt="截屏2025-04-21 下午11 02 27" src="https://github.com/user-attachments/assets/13ea5a66-bdba-4d8f-9975-897a2a981cd6" />
 
+Swift UI version：
+<img width="488" alt="截屏2025-04-22 上午10 26 31" src="https://github.com/user-attachments/assets/c8884807-fd4f-4231-8d2a-0b3b938244f6" />
 
