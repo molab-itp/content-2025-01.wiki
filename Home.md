@@ -19,6 +19,8 @@ Welcome to the content-2025-01 wiki!
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/10_multi.md#homework-week10)
 
+**Homework Links**
+
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week10)
@@ -31,6 +33,8 @@ Welcome to the content-2025-01 wiki!
 ## Week 09 Homework
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/09_multi.md#homework-week09)
+
+**Homework Links**
 
 - 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
