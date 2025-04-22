@@ -1,5 +1,12 @@
 # Final Project: Room Scan Annotate
 
+***
+
+Update 2 (4/22/2025): I made a little more progress. I figured out how to make the text bigger for each annotation and actually got the edit and delete buttons to work (they did not previously). I also made the room titles edit-able in the detail view and gallery view. I added some camera buttons to move the camera around, and it works most of the time.
+
+I still want to beautify the UI and make the dot square like a sticky note, and Scenekit more intuitive.
+***
+
 Working off of [Create a 3D model of an interior room by guiding the user through an AR experience]
 (https://developer.apple.com/documentation/roomplan/create_a_3d_model_of_an_interior_room_by_guiding_the_user_through_an_ar_experience),
 I want to make an app where you create a 3D model of an interior room through an AR experience. Then, I want to annotate the model by placing a dot on the model in SceneKit and picking it from a gallery.
@@ -15,6 +22,7 @@ Update: I made progress adding a dot in Scenekit after the model is created. I a
 It's not pretty currently, but it's good progress and validates that the basic functionality of what I'm going for is feasible. Next, I want to make the dot square like a sticky note, make the SceneKit view more user-friendly to rotate, bigger text in space, and a smoother process overall.
 
 ***
+
 
 ## what programming languages have you used? how much?
 
