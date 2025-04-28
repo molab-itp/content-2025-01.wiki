@@ -1,5 +1,20 @@
 Welcome to the content-2025-01 wiki!
 
+## Week 12 Homework
+
+- enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/12_workshop.md#homework-week12)
+
+**Homework Links**
+
+- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+
 ## Week 11 Homework
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/11_proposal.md#homework-week11)
@@ -43,7 +58,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
 - 06 rotel -- [Youtube Gallery](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/Week09-YoutubeGallery)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week09)
-- 08 Taskin -- [Updated Study Journal] 
+- 08 Taskin -- [Updated Study Journal]
 
 ## Week 08 Homework
 
@@ -56,7 +71,8 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
 - 06 rotel -- [Hand Detect Draw](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/08-handDetectDraw)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week08)
-- 08 Taskin --  [Updated Study Journal] 
+- 08 Taskin -- [Updated Study Journal]
+
 ## Week 07 Homework
 
 - enter required links below [details](https://github.com/molab-itp/content-2025-01/blob/main/weeks/07_photo.md#homework-week07)
