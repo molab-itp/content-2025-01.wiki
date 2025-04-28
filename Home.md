@@ -11,7 +11,7 @@ Welcome to the content-2025-01 wiki!
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
-- 06 rotel -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 06 rotel -- [RoomScanAnnotate 3](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 
