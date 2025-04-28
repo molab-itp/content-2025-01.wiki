@@ -2,6 +2,18 @@
 
 ***
 
+Update 3 (4/28/2025): I made more progress, especially in making notes more readable. I finally cracked how to add background color to 3D text. Moreover, I decided to make the walls of the model more transparent so that text didn't cut off through a wall. Also, I figured out how to change the color of the skybox around the model so it didn't have to always be a black void. Before the last week, I'd like to:
+
+-— make camera moving ui prettier and more accurate
+
+-— can I make the walls/objects different colors in 3D model? Use color picker for user to select color and transparency of each thing? - answer is yes, I found.
+
+-— Have a changeable thumbnail in gallery view that the user can set
+
+-- If I have time (probably won't), maybe I can add cubemaps/images to the skybox picker. 
+
+***
+
 Update 2 (4/22/2025): I made a little more progress. I figured out how to make the text bigger for each annotation and actually got the edit and delete buttons to work (they did not previously). I also made the room titles edit-able in the detail view and gallery view. I added some camera buttons to move the camera around, and it works most of the time.
 
 I still want to beautify the UI and make the dot square like a sticky note, and Scenekit more intuitive.
