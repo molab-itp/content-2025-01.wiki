@@ -13,7 +13,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 06 rotel -- [RoomScanAnnotate 3](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [Updated DeepCure](https://github.com/yaakulya123/DeepCure)
-- 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 08 Taskin -- [Health API Integrated Update](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project)
 
 ## Week 11 Homework
 
@@ -28,7 +28,7 @@ Welcome to the content-2025-01 wiki!
 - 05 arnie -- [Title of homework](https://drive.google.com/drive/folders/17DtyPMdCkhKbPdMbsxAn2fUhLOOPkZDV?usp=share_link)
 - 06 rotel -- [RoomScan Annotate 2](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [DeepCure Prototype](https://github.com/yaakulya123/DeepCure/tree/main/DeepCure)
-- 08 Taskin -- [First Prototype of Final Project with Health Kit API](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project/Health_Final%20Project)
+- 08 Taskin -- [First Prototype of Final Project with Health Kit API Demo](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project/Health_Final%20Project)
 
 ## Week 10 Homework
 
