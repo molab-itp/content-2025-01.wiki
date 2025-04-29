@@ -6,7 +6,7 @@ Welcome to the content-2025-01 wiki!
 
 **Homework Links**
 
-- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 01 Arya-Bansal -- [The space between us](https://github.com/stark11275/molab-2025-01-arya)
 - 02 yifan -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 04 Surya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
