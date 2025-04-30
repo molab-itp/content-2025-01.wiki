@@ -10,7 +10,7 @@ Welcome to the content-2025-01 wiki!
 - 02 yifan -- [Color For Today](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Color%20For%20Today_%E5%89%AF%E6%9C%AC)
 - 03 Prisha -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
 - 04 Surya -- [Thoughtsort](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Thoughtsort_UI)
-- 05 arnie -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week12)
+- 05 arnie -- [wardrobe app](https://github.com/arnavpatel82/molab-arnavpatel82)
 - 06 rotel -- [RoomScanAnnotate 3](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
 - 07 Yaakulya -- [Updated DeepCure](https://github.com/yaakulya123/DeepCure)
 - 08 Taskin -- [Health API Integrated Update](https://github.com/TaskinRe/Molab-2025-01-Taskin/tree/main/Health_Final%20Project)
