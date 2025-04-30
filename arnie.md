@@ -2,6 +2,9 @@ LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
 ### Final Project Concept: 
 
+## Week 12
+**Update on my project:** After looking through the CoreML library and other ML repositories (such as huggingface), I couldn't find a model that was appropriate for the dynamic outfit recognition from a photo. The closest I found was an image segmentation model from Facebook but that wasn't quite what I was looking for. Since training my own model is out of the scope of this project (and indeed I have no idea how even to begin doing that for this specific functionality), I unfortunately will have to axe this feature. Luckily, the NLP functionality is looking good and the basics of the project is up and working, so it's not all bad news.
+
 
 ## Week 07
 **Personal Learning:** I am thinking about making an app to plan outfits and log and store existing clothes in a database. I also want to add a recognition feature to log outfits. You upload a photo of you wearing an outfit and it can recognise what you are wearing based on the clothes in the database. This will probably require integration of apple's computer vision library, and I am looking into this.
