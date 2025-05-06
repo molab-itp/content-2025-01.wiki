@@ -2,7 +2,7 @@ LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
 FINAL PROJECT REPO: [Wardrobe-App](https://github.com/arnavpatel82/Wardrobe-App)
 
-## Week 15
+## Week 13
 Overall I really enjoyed working on this project. I was bummed out that I couldn't do the image recognition feature, but am glad that the background removal and Google Cloud Vision API call worked. I actually found the results of the model quite interesting, as it was able to detect the style of a skirt correctly but misinterpreted a shirt and a pair of pants. So it would be super specific sometimes and kinda dumb at other times. Also although the background removal feature works great, it does annoy me that I can only get 10 free API calls before needing to pay for it. I think if I research some more I can find a free alternative.
 
 In terms of struggles, I did have difficulty setting up the basic functionality and the search feature because I still find swift and Xcode really unfamiliar, but I think if I keep at it I will improve over time.
