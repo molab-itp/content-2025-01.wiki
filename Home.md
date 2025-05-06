@@ -12,7 +12,7 @@ Welcome to the content-2025-01 wiki!
 - 04 Surya -- [thoughtsort](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Thoughtsort_UI)
 - 05 arnie -- [Wardrobe App](https://github.com/arnavpatel82/Wardrobe-App)
 - 06 rotel -- [Room Scan Annotate](https://github.com/ryrotella/molab-2025-01-rotel/tree/main/RoomScan_Annotate)
-- 07 Yaakulya -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week13)
+- 07 Yaakulya -- [DeepCure](https://github.com/yaakulya123/DeepCure1/tree/main)
 - 08 Taskin -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week13)
 
 ## Week 12 Homework
