@@ -1,7 +1,7 @@
 # Final Project: Room Scan Annotate
 ***
 
-Update 4 (5/5/2025): I got rid of some Camera Movement UI buttons and scaled the model to a bigger, more viewable size in RoomModelView. 
+Update 4 (5/5/2025): I got rid of some Camera Movement UI buttons and tried making the camera buttons more responsive to a change in angle. 
 
 ***
 
