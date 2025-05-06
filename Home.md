@@ -6,7 +6,7 @@ Welcome to the content-2025-01 wiki!
 
 **Homework Links**
 
-- 01 Arya-Bansal -- [Title of homework](Link to your homework repo molab-2025-01-nickname/week13)
+- 01 Arya-Bansal -- [One question](https://github.com/stark11275/molab-2025-01-arya/tree/main/week10/Onequestion)
 - 02 yifan -- [ColorForToday](https://github.com/ccyffan/Molab-2025-01-yifan/tree/main/Color%20For%20Today_%E5%89%AF%E6%9C%AC)
 - 03 Prisha -- [Beauty Access Sorter](https://github.com/prishajain-23/beautyaccess-sorter)
 - 04 Surya -- [thoughtsort](https://github.com/kickingkeys/Molab-2025-01-Surya/tree/main/Thoughtsort_UI)
