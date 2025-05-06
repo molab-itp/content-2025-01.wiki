@@ -1,6 +1,11 @@
 LINK: https://github.com/arnavpatel82/molab-arnavpatel82
 
-### Final Project Concept: 
+FINAL PROJECT REPO: [Wardrobe-App](https://github.com/arnavpatel82/Wardrobe-App)
+
+## Week 15
+Overall I really enjoyed working on this project. I was bummed out that I couldn't do the image recognition feature, but am glad that the background removal and Google Cloud Vision API call worked. I actually found the results of the model quite interesting, as it was able to detect the style of a skirt correctly but misinterpreted a shirt and a pair of pants. So it would be super specific sometimes and kinda dumb at other times. Also although the background removal feature works great, it does annoy me that I can only get 10 free API calls before needing to pay for it. I think if I research some more I can find a free alternative.
+
+In terms of struggles, I did have difficulty setting up the basic functionality and the search feature because I still find swift and Xcode really unfamiliar, but I think if I keep at it I will improve over time.
 
 ## Week 12
 **Update on my project:** After looking through the CoreML library and other ML repositories (such as huggingface), I couldn't find a model that was appropriate for the dynamic outfit recognition from a photo. The closest I found was an image segmentation model from Facebook but that wasn't quite what I was looking for. Since training my own model is out of the scope of this project (and indeed I have no idea how even to begin doing that for this specific functionality), I unfortunately will have to axe this feature. Luckily, the NLP functionality is looking good and the basics of the project is up and working, so it's not all bad news.
